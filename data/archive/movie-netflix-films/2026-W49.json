@@ -1,0 +1,65 @@
+{
+  "slug": "movie-netflix-films",
+  "week_id": "2026-W49",
+  "year": 2026,
+  "week": 49,
+  "period": "2026-11-22 주간",
+  "collected_date": "2026-11-30",
+  "items": [
+    {
+      "name": "Guarding Stars",
+      "sub": "차트 1주차",
+      "value": "2,760만 회"
+    },
+    {
+      "name": "Heartland",
+      "sub": "차트 2주차",
+      "value": "1,480만 회"
+    },
+    {
+      "name": "Steps",
+      "sub": "차트 1주차",
+      "value": "1,140만 회"
+    },
+    {
+      "name": "Dr. Seuss' The Grinch",
+      "sub": "차트 16주차",
+      "value": "840만 회"
+    },
+    {
+      "name": "Russell Brand: Open Secret",
+      "sub": "차트 1주차",
+      "value": "610만 회"
+    },
+    {
+      "name": "Despicable Me 4",
+      "sub": "차트 12주차",
+      "value": "510만 회"
+    },
+    {
+      "name": "Obsession",
+      "sub": "차트 1주차",
+      "value": "480만 회"
+    },
+    {
+      "name": "The Gospel of Christmas",
+      "sub": "차트 2주차",
+      "value": "450만 회"
+    },
+    {
+      "name": "Allen",
+      "sub": "차트 2주차",
+      "value": "360만 회"
+    },
+    {
+      "name": "How the Grinch Stole Christmas",
+      "sub": "차트 10주차",
+      "value": "310만 회"
+    }
+  ],
+  "changes": [
+    "1위 교체 — Heartland → Guarding Stars",
+    "신규 진입 6개: 1위 Guarding Stars, 3위 Steps, 4위 Dr. Seuss' The Grinch, 5위 Russell Brand: Open Secret, 6위 Despicable Me 4",
+    "순위 이탈 6개: A Dog's Perfect Christmas, Reminders of Him, Sing 2, Funny Money: The Dane Cook Story, All the Pretty Horses"
+  ]
+}

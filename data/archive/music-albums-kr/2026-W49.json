@@ -1,0 +1,91 @@
+{
+  "slug": "music-albums-kr",
+  "week_id": "2026-W49",
+  "year": 2026,
+  "week": 49,
+  "period": null,
+  "collected_date": "2026-11-30",
+  "items": [
+    {
+      "name": "33",
+      "sub": "혁오",
+      "url": "https://music.apple.com/kr/album/33/6830586251"
+    },
+    {
+      "name": "MAINSTREAM2",
+      "sub": "키드밀리 & OKASHII",
+      "url": "https://music.apple.com/kr/album/mainstream2/6838642919"
+    },
+    {
+      "name": "PULSE - EP",
+      "sub": "리센느",
+      "url": "https://music.apple.com/kr/album/pulse-ep/6828335122"
+    },
+    {
+      "name": "TEAM BABY",
+      "sub": "검정치마",
+      "url": "https://music.apple.com/kr/album/team-baby/1242154383"
+    },
+    {
+      "name": "킁",
+      "sub": "씨잼",
+      "url": "https://music.apple.com/kr/album/keung/1463936919"
+    },
+    {
+      "name": "오보에",
+      "sub": "양홍원",
+      "url": "https://music.apple.com/kr/album/3-steps-forward-2-steps-back/1573192793"
+    },
+    {
+      "name": "The Ship Of Theseus",
+      "sub": "Various Artists",
+      "url": "https://music.apple.com/kr/album/the-ship-of-theseus/6831544902"
+    },
+    {
+      "name": "Grand Theft Auto VI: The Album (Deluxe Edition)",
+      "sub": "Various Artists",
+      "url": "https://music.apple.com/kr/album/grand-theft-auto-vi-the-album-deluxe-edition/6837496123"
+    },
+    {
+      "name": "BREAK EVEN - EP",
+      "sub": "아일릿",
+      "url": "https://music.apple.com/kr/album/break-even-ep/6818511623"
+    },
+    {
+      "name": "그 마음은 곧, 평화",
+      "sub": "오월오일",
+      "url": "https://music.apple.com/kr/album/peace-isnt-it/6839447898"
+    },
+    {
+      "name": "PERFECT STORM - EP",
+      "sub": "투모로우바이투게더",
+      "url": "https://music.apple.com/kr/album/perfect-storm-ep/6815062084"
+    },
+    {
+      "name": "DREAM AFTER DREAM",
+      "sub": "NCT DREAM",
+      "url": "https://music.apple.com/kr/album/dream-after-dream/6827483714"
+    },
+    {
+      "name": "새천년",
+      "sub": "Unofficialboyy",
+      "url": "https://music.apple.com/kr/album/saecheonnyeon/6811808019"
+    },
+    {
+      "name": "S.W.I.S.H. - EP",
+      "sub": "LNGSHOT",
+      "url": "https://music.apple.com/kr/album/s-w-i-s-h-ep/6821311332"
+    },
+    {
+      "name": "WAVY BABY",
+      "sub": "Colde",
+      "url": "https://music.apple.com/kr/album/wavy-baby/6837044761"
+    }
+  ],
+  "changes": [
+    "1위 교체 — PULSE - EP → 33",
+    "신규 진입 5개: 1위 33, 2위 MAINSTREAM2, 8위 Grand Theft Auto VI: The Album (Deluxe Edition), 10위 그 마음은 곧, 평화, 15위 WAVY BABY",
+    "순위 이탈 5개: Grand Theft Auto VI: The Album, TUNE & PLAY - EP, Red Bottom, TEEN TROUBLES, SS-POP 3",
+    "최대 상승 — TEAM BABY (7위 → 4위)"
+  ]
+}

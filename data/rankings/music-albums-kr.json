@@ -9,7 +9,7 @@
   "value_label": "애플 뮤직 앨범 재생량 순위 (대한민국)",
   "source": "Apple Music 공식 차트 — 인기 앨범(대한민국)",
   "source_url": "https://rss.marketingtools.apple.com/api/v2/kr/music/most-played/15/albums.json",
-  "collected_date": "2026-11-30",
+  "collected_date": "2026-12-01",
   "related": [
     "music-applemusic-kr"
   ],
@@ -20,14 +20,19 @@
   ],
   "items": [
     {
+      "name": "Unspecial - The 4th Album",
+      "sub": "태연",
+      "url": "https://music.apple.com/kr/album/unspecial-the-4th-album/6835781570"
+    },
+    {
       "name": "33",
       "sub": "혁오",
       "url": "https://music.apple.com/kr/album/33/6830586251"
     },
     {
-      "name": "MAINSTREAM2",
+      "name": "MAINSTREAM 2",
       "sub": "키드밀리 & OKASHII",
-      "url": "https://music.apple.com/kr/album/mainstream2/6838642919"
+      "url": "https://music.apple.com/kr/album/mainstream-2/6838642919"
     },
     {
       "name": "PULSE - EP",
@@ -45,6 +50,11 @@
       "url": "https://music.apple.com/kr/album/keung/1463936919"
     },
     {
+      "name": "Grand Theft Auto VI: The Album (Deluxe Edition)",
+      "sub": "Various Artists",
+      "url": "https://music.apple.com/kr/album/grand-theft-auto-vi-the-album-deluxe-edition/6837496123"
+    },
+    {
       "name": "오보에",
       "sub": "양홍원",
       "url": "https://music.apple.com/kr/album/3-steps-forward-2-steps-back/1573192793"
@@ -53,21 +63,6 @@
       "name": "The Ship Of Theseus",
       "sub": "Various Artists",
       "url": "https://music.apple.com/kr/album/the-ship-of-theseus/6831544902"
-    },
-    {
-      "name": "Grand Theft Auto VI: The Album (Deluxe Edition)",
-      "sub": "Various Artists",
-      "url": "https://music.apple.com/kr/album/grand-theft-auto-vi-the-album-deluxe-edition/6837496123"
-    },
-    {
-      "name": "BREAK EVEN - EP",
-      "sub": "아일릿",
-      "url": "https://music.apple.com/kr/album/break-even-ep/6818511623"
-    },
-    {
-      "name": "그 마음은 곧, 평화",
-      "sub": "오월오일",
-      "url": "https://music.apple.com/kr/album/peace-isnt-it/6839447898"
     },
     {
       "name": "PERFECT STORM - EP",
@@ -80,19 +75,24 @@
       "url": "https://music.apple.com/kr/album/dream-after-dream/6827483714"
     },
     {
+      "name": "BREAK EVEN - EP",
+      "sub": "아일릿",
+      "url": "https://music.apple.com/kr/album/break-even-ep/6818511623"
+    },
+    {
       "name": "새천년",
       "sub": "Unofficialboyy",
       "url": "https://music.apple.com/kr/album/saecheonnyeon/6811808019"
     },
     {
+      "name": "그 마음은 곧, 평화",
+      "sub": "오월오일",
+      "url": "https://music.apple.com/kr/album/peace-isnt-it/6839447898"
+    },
+    {
       "name": "S.W.I.S.H. - EP",
       "sub": "LNGSHOT",
       "url": "https://music.apple.com/kr/album/s-w-i-s-h-ep/6821311332"
-    },
-    {
-      "name": "WAVY BABY",
-      "sub": "Colde",
-      "url": "https://music.apple.com/kr/album/wavy-baby/6837044761"
     }
   ],
   "refresh": {

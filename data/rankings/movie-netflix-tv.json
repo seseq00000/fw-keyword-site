@@ -9,7 +9,7 @@
   "value_label": "주간 시청 수 (2026-07-20 ~ 07-26)",
   "source": "Netflix Top 10 공식 데이터 (top10.netflix.com)",
   "source_url": "https://top10.netflix.com/data/all-weeks-global.tsv",
-  "collected_date": "2026-11-25",
+  "collected_date": "2026-12-02",
   "related": [
     "movie-netflix-films",
     "movie-netflix"
@@ -21,54 +21,54 @@
   ],
   "items": [
     {
-      "name": "The Law of Beasts",
-      "sub": "시즌 1 · 차트 1주차",
-      "value": "580만 회"
-    },
-    {
-      "name": "Murder in Galicia",
+      "name": "The Blue Road",
       "sub": "리미티드 시리즈 · 차트 2주차",
-      "value": "440만 회"
-    },
-    {
-      "name": "The Empress",
-      "sub": "시즌 3 · 차트 2주차",
-      "value": "430만 회"
-    },
-    {
-      "name": "Alicia's Law",
-      "sub": "시즌 1 · 차트 2주차",
       "value": "360만 회"
     },
     {
-      "name": "Lupin",
-      "sub": "파트 4 · 차트 5주차",
+      "name": "The Law of Beasts",
+      "sub": "시즌 1 · 차트 2주차",
       "value": "250만 회"
     },
     {
-      "name": "ChiaroScuro",
-      "sub": "시즌 1 · 차트 1주차",
-      "value": "240만 회"
-    },
-    {
-      "name": "The Blue Road",
-      "sub": "리미티드 시리즈 · 차트 1주차",
-      "value": "230만 회"
-    },
-    {
-      "name": "Dead-End Job",
-      "sub": "리미티드 시리즈 · 차트 4주차",
+      "name": "The Empress",
+      "sub": "시즌 3 · 차트 3주차",
       "value": "220만 회"
     },
     {
-      "name": "Doctor X: Mafia in White",
-      "sub": "리미티드 시리즈 · 차트 7주차",
-      "value": "210만 회"
+      "name": "Always on Call",
+      "sub": "시즌 1 · 차트 1주차",
+      "value": "190만 회"
     },
     {
-      "name": "Anaesthesia",
+      "name": "Toos: The Van der Valk Kidnapping",
+      "sub": "리미티드 시리즈 · 차트 1주차",
+      "value": "180만 회"
+    },
+    {
+      "name": "Alicia's Law",
       "sub": "시즌 1 · 차트 3주차",
-      "value": "190만 회"
+      "value": "170만 회"
+    },
+    {
+      "name": "Lupin",
+      "sub": "파트 4 · 차트 6주차",
+      "value": "160만 회"
+    },
+    {
+      "name": "100 Days of Deception",
+      "sub": "리미티드 시리즈 · 차트 3주차",
+      "value": "150만 회"
+    },
+    {
+      "name": "Stranded with my Mother-in-Law",
+      "sub": "시즌 4 · 차트 1주차",
+      "value": "150만 회"
+    },
+    {
+      "name": "Murder in Galicia",
+      "sub": "리미티드 시리즈 · 차트 3주차",
+      "value": "150만 회"
     }
   ],
   "refresh": {

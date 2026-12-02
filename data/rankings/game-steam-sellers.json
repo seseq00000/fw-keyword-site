@@ -11,7 +11,7 @@
   "value_label": "스팀 한국 스토어 판매가",
   "source": "Steam 스토어 공식 API — 인기 판매(한국)",
   "source_url": "https://store.steampowered.com/api/featuredcategories?cc=kr&l=korean",
-  "collected_date": "2026-12-01",
+  "collected_date": "2026-12-02",
   "related": [
     "game-steam",
     "game-popular"
@@ -23,16 +23,22 @@
   ],
   "items": [
     {
-      "name": "Call of Duty®: Modern Warfare® 4",
-      "sub": "15% 할인 (정가 80,000원)",
-      "value": "68,000원",
-      "url": "https://store.steampowered.com/app/4435490/"
-    },
-    {
       "name": "Warhammer 40,000: Dawn of War IV Commander Edition",
       "sub": "10% 할인 (정가 101,500원)",
       "value": "91,350원",
       "url": "https://store.steampowered.com/app/1624417/"
+    },
+    {
+      "name": "Dub Night Live",
+      "sub": "",
+      "value": "3,300원",
+      "url": "https://store.steampowered.com/app/5099290/"
+    },
+    {
+      "name": "Warhammer 40,000: Dawn of War IV",
+      "sub": "10% 할인 (정가 67,700원)",
+      "value": "60,930원",
+      "url": "https://store.steampowered.com/app/2272360/"
     },
     {
       "name": "Cyberpunk 2077",
@@ -47,28 +53,16 @@
       "url": "https://store.steampowered.com/app/32470/"
     },
     {
-      "name": "Red Dead Redemption 2",
-      "sub": "75% 할인 (정가 73,000원)",
-      "value": "18,250원",
-      "url": "https://store.steampowered.com/app/1174180/"
-    },
-    {
-      "name": "Football Manager 27",
-      "sub": "",
-      "value": "69,800원",
-      "url": "https://store.steampowered.com/app/4530370/"
-    },
-    {
       "name": "프리스타일 풋볼 2",
       "sub": "10% 할인 (정가 39,000원)",
       "value": "35,100원",
       "url": "https://store.steampowered.com/app/4004820/"
     },
     {
-      "name": "Warhammer 40,000: Dawn of War IV",
-      "sub": "10% 할인 (정가 67,700원)",
-      "value": "60,930원",
-      "url": "https://store.steampowered.com/app/2272360/"
+      "name": "Barotrauma - Home & Harbor Expansion",
+      "sub": "10% 할인 (정가 21,000원)",
+      "value": "18,900원",
+      "url": "https://store.steampowered.com/app/3714450/"
     },
     {
       "name": "사이버펑크 2077: 팬텀 리버티",
@@ -77,10 +71,16 @@
       "url": "https://store.steampowered.com/app/2138330/"
     },
     {
-      "name": "Dub Night Live",
-      "sub": "",
-      "value": "3,300원",
-      "url": "https://store.steampowered.com/app/5099290/"
+      "name": "Red Dead Redemption 2",
+      "sub": "75% 할인 (정가 73,000원)",
+      "value": "18,250원",
+      "url": "https://store.steampowered.com/app/1174180/"
+    },
+    {
+      "name": "Grand Theft Auto V 인핸스드",
+      "sub": "56% 할인 (정가 55,000원)",
+      "value": "24,200원",
+      "url": "https://store.steampowered.com/app/3240220/"
     }
   ],
   "refresh": {

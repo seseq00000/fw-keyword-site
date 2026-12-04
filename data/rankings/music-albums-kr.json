@@ -9,7 +9,7 @@
   "value_label": "애플 뮤직 앨범 재생량 순위 (대한민국)",
   "source": "Apple Music 공식 차트 — 인기 앨범(대한민국)",
   "source_url": "https://rss.marketingtools.apple.com/api/v2/kr/music/most-played/15/albums.json",
-  "collected_date": "2026-12-03",
+  "collected_date": "2026-12-04",
   "related": [
     "music-applemusic-kr"
   ],
@@ -20,14 +20,14 @@
   ],
   "items": [
     {
-      "name": "Unspecial - The 4th Album",
-      "sub": "태연",
-      "url": "https://music.apple.com/kr/album/unspecial-the-4th-album/6835781570"
-    },
-    {
       "name": "Prankstar",
       "sub": "코드 쿤스트",
       "url": "https://music.apple.com/kr/album/prankstar/6841269747"
+    },
+    {
+      "name": "Unspecial - The 4th Album",
+      "sub": "태연",
+      "url": "https://music.apple.com/kr/album/unspecial-the-4th-album/6835781570"
     },
     {
       "name": "33",
@@ -35,24 +35,24 @@
       "url": "https://music.apple.com/kr/album/33/6830586251"
     },
     {
-      "name": "MAINSTREAM 2",
-      "sub": "키드밀리 & OKASHII",
-      "url": "https://music.apple.com/kr/album/mainstream-2/6838642919"
-    },
-    {
       "name": "PULSE - EP",
       "sub": "리센느",
       "url": "https://music.apple.com/kr/album/pulse-ep/6828335122"
     },
     {
-      "name": "킁",
-      "sub": "씨잼",
-      "url": "https://music.apple.com/kr/album/keung/1463936919"
-    },
-    {
       "name": "TEAM BABY",
       "sub": "검정치마",
       "url": "https://music.apple.com/kr/album/team-baby/1242154383"
+    },
+    {
+      "name": "MAINSTREAM 2",
+      "sub": "키드밀리 & OKASHII",
+      "url": "https://music.apple.com/kr/album/mainstream-2/6838642919"
+    },
+    {
+      "name": "킁",
+      "sub": "씨잼",
+      "url": "https://music.apple.com/kr/album/keung/1463936919"
     },
     {
       "name": "오보에",
@@ -70,14 +70,14 @@
       "url": "https://music.apple.com/kr/album/grand-theft-auto-vi-the-album-deluxe-edition/6837496123"
     },
     {
-      "name": "BREAK EVEN - EP",
-      "sub": "아일릿",
-      "url": "https://music.apple.com/kr/album/break-even-ep/6818511623"
-    },
-    {
       "name": "PERFECT STORM - EP",
       "sub": "투모로우바이투게더",
       "url": "https://music.apple.com/kr/album/perfect-storm-ep/6815062084"
+    },
+    {
+      "name": "BREAK EVEN - EP",
+      "sub": "아일릿",
+      "url": "https://music.apple.com/kr/album/break-even-ep/6818511623"
     },
     {
       "name": "100일의 거짓말 (Original Soundtrack)",
@@ -85,14 +85,14 @@
       "url": "https://music.apple.com/kr/album/100-days-of-deception-original-soundtrack/6839878856"
     },
     {
-      "name": "The Ship Of Theseus",
-      "sub": "Various Artists",
-      "url": "https://music.apple.com/kr/album/the-ship-of-theseus/6831544902"
-    },
-    {
       "name": "DREAM AFTER DREAM",
       "sub": "NCT DREAM",
       "url": "https://music.apple.com/kr/album/dream-after-dream/6827483714"
+    },
+    {
+      "name": "m@x",
+      "sub": "밀리맥스",
+      "url": "https://music.apple.com/kr/album/m-x/6841248434"
     }
   ],
   "refresh": {

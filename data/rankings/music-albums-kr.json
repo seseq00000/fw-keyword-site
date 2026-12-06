@@ -9,7 +9,7 @@
   "value_label": "애플 뮤직 앨범 재생량 순위 (대한민국)",
   "source": "Apple Music 공식 차트 — 인기 앨범(대한민국)",
   "source_url": "https://rss.marketingtools.apple.com/api/v2/kr/music/most-played/15/albums.json",
-  "collected_date": "2026-12-05",
+  "collected_date": "2026-12-06",
   "related": [
     "music-applemusic-kr"
   ],
@@ -25,14 +25,14 @@
       "url": "https://music.apple.com/kr/album/prankstar/6841269747"
     },
     {
-      "name": "Unspecial - The 4th Album",
-      "sub": "태연",
-      "url": "https://music.apple.com/kr/album/unspecial-the-4th-album/6835781570"
-    },
-    {
       "name": "NITROUS",
       "sub": "Don Toliver",
       "url": "https://music.apple.com/kr/album/nitrous/6842594048"
+    },
+    {
+      "name": "Unspecial - The 4th Album",
+      "sub": "태연",
+      "url": "https://music.apple.com/kr/album/unspecial-the-4th-album/6835781570"
     },
     {
       "name": "33",
@@ -55,14 +55,19 @@
       "url": "https://music.apple.com/kr/album/keung/1463936919"
     },
     {
+      "name": "오보에",
+      "sub": "양홍원",
+      "url": "https://music.apple.com/kr/album/3-steps-forward-2-steps-back/1573192793"
+    },
+    {
       "name": "MAINSTREAM 2",
       "sub": "키드밀리 & OKASHII",
       "url": "https://music.apple.com/kr/album/mainstream-2/6838642919"
     },
     {
-      "name": "오보에",
-      "sub": "양홍원",
-      "url": "https://music.apple.com/kr/album/3-steps-forward-2-steps-back/1573192793"
+      "name": "WINDMILL",
+      "sub": "Mark Lee",
+      "url": "https://music.apple.com/kr/album/windmill/6838634324"
     },
     {
       "name": "새천년",
@@ -70,24 +75,19 @@
       "url": "https://music.apple.com/kr/album/saecheonnyeon/6811808019"
     },
     {
-      "name": "Grand Theft Auto VI: The Album (Deluxe Edition)",
-      "sub": "Various Artists",
-      "url": "https://music.apple.com/kr/album/grand-theft-auto-vi-the-album-deluxe-edition/6837496123"
-    },
-    {
       "name": "BREAK EVEN - EP",
       "sub": "아일릿",
       "url": "https://music.apple.com/kr/album/break-even-ep/6818511623"
     },
     {
+      "name": "Grand Theft Auto VI: The Album (Deluxe Edition)",
+      "sub": "Various Artists",
+      "url": "https://music.apple.com/kr/album/grand-theft-auto-vi-the-album-deluxe-edition/6837496123"
+    },
+    {
       "name": "PERFECT STORM - EP",
       "sub": "투모로우바이투게더",
       "url": "https://music.apple.com/kr/album/perfect-storm-ep/6815062084"
-    },
-    {
-      "name": "WINDMILL",
-      "sub": "Mark Lee",
-      "url": "https://music.apple.com/kr/album/windmill/6838634324"
     },
     {
       "name": "100일의 거짓말 (Original Soundtrack)",

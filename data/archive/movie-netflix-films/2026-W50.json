@@ -1,0 +1,65 @@
+{
+  "slug": "movie-netflix-films",
+  "week_id": "2026-W50",
+  "year": 2026,
+  "week": 50,
+  "period": "2026-11-29 주간",
+  "collected_date": "2026-12-07",
+  "items": [
+    {
+      "name": "Steps",
+      "sub": "차트 2주차",
+      "value": "2,050만 회"
+    },
+    {
+      "name": "Guarding Stars",
+      "sub": "차트 2주차",
+      "value": "1,770만 회"
+    },
+    {
+      "name": "The Mosquito Bowl",
+      "sub": "차트 1주차",
+      "value": "1,370만 회"
+    },
+    {
+      "name": "Spider-Man: Brand New Day",
+      "sub": "차트 1주차",
+      "value": "950만 회"
+    },
+    {
+      "name": "Dr. Seuss' The Grinch",
+      "sub": "차트 17주차",
+      "value": "700만 회"
+    },
+    {
+      "name": "All for Christmas",
+      "sub": "차트 1주차",
+      "value": "460만 회"
+    },
+    {
+      "name": "Rob Lowe: The Outsider",
+      "sub": "차트 1주차",
+      "value": "420만 회"
+    },
+    {
+      "name": "Heartland",
+      "sub": "차트 3주차",
+      "value": "410만 회"
+    },
+    {
+      "name": "Despicable Me 4",
+      "sub": "차트 13주차",
+      "value": "270만 회"
+    },
+    {
+      "name": "Insidious: Out of the Further",
+      "sub": "차트 1주차",
+      "value": "270만 회"
+    }
+  ],
+  "changes": [
+    "1위 교체 — Guarding Stars → Steps",
+    "신규 진입 5개: 3위 The Mosquito Bowl, 4위 Spider-Man: Brand New Day, 6위 All for Christmas, 7위 Rob Lowe: The Outsider, 10위 Insidious: Out of the Further",
+    "순위 이탈 5개: Russell Brand: Open Secret, Obsession, The Gospel of Christmas, Allen, How the Grinch Stole Christmas"
+  ]
+}

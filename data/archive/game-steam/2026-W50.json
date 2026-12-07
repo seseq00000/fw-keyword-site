@@ -1,0 +1,55 @@
+{
+  "slug": "game-steam",
+  "week_id": "2026-W50",
+  "year": 2026,
+  "week": 50,
+  "period": null,
+  "collected_date": "2026-12-07",
+  "items": [
+    {
+      "name": "Counter-Strike 2",
+      "sub": "최고 동시접속 127만 명"
+    },
+    {
+      "name": "Dota 2",
+      "sub": "최고 동시접속 109.8만 명 · 직전 주 3위"
+    },
+    {
+      "name": "PUBG: BATTLEGROUNDS",
+      "sub": "최고 동시접속 83.4만 명 · 직전 주 2위"
+    },
+    {
+      "name": "Wallpaper Engine",
+      "sub": "최고 동시접속 11.9만 명"
+    },
+    {
+      "name": "ROB RUN",
+      "sub": "최고 동시접속 44.6만 명"
+    },
+    {
+      "name": "Deadlock",
+      "sub": "최고 동시접속 21.6만 명"
+    },
+    {
+      "name": "Apex 레전드™",
+      "sub": "최고 동시접속 23.2만 명"
+    },
+    {
+      "name": "Slay the Spire 2",
+      "sub": "최고 동시접속 12.9만 명"
+    },
+    {
+      "name": "톰 클랜시의 레인보우식스 시즈",
+      "sub": "최고 동시접속 9.3만 명 · 직전 주 17위"
+    },
+    {
+      "name": "콜 오브 듀티®",
+      "sub": "최고 동시접속 10.5만 명"
+    }
+  ],
+  "changes": [
+    "1위 Counter-Strike 2 — 자리 유지",
+    "신규 진입 1개: 9위 톰 클랜시의 레인보우식스 시즈",
+    "순위 이탈 1개: Grand Theft Auto V 인핸스드"
+  ]
+}

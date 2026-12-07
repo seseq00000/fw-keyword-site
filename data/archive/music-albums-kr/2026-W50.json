@@ -1,0 +1,91 @@
+{
+  "slug": "music-albums-kr",
+  "week_id": "2026-W50",
+  "year": 2026,
+  "week": 50,
+  "period": null,
+  "collected_date": "2026-12-07",
+  "items": [
+    {
+      "name": "Prankstar",
+      "sub": "코드 쿤스트",
+      "url": "https://music.apple.com/kr/album/prankstar/6841269747"
+    },
+    {
+      "name": "NITROUS",
+      "sub": "Don Toliver",
+      "url": "https://music.apple.com/kr/album/nitrous/6842594048"
+    },
+    {
+      "name": "Unspecial - The 4th Album",
+      "sub": "태연",
+      "url": "https://music.apple.com/kr/album/unspecial-the-4th-album/6835781570"
+    },
+    {
+      "name": "33",
+      "sub": "혁오",
+      "url": "https://music.apple.com/kr/album/33/6830586251"
+    },
+    {
+      "name": "TEAM BABY",
+      "sub": "검정치마",
+      "url": "https://music.apple.com/kr/album/team-baby/1242154383"
+    },
+    {
+      "name": "PULSE - EP",
+      "sub": "리센느",
+      "url": "https://music.apple.com/kr/album/pulse-ep/6828335122"
+    },
+    {
+      "name": "킁",
+      "sub": "씨잼",
+      "url": "https://music.apple.com/kr/album/keung/1463936919"
+    },
+    {
+      "name": "오보에",
+      "sub": "양홍원",
+      "url": "https://music.apple.com/kr/album/3-steps-forward-2-steps-back/1573192793"
+    },
+    {
+      "name": "BREAK EVEN - EP",
+      "sub": "아일릿",
+      "url": "https://music.apple.com/kr/album/break-even-ep/6818511623"
+    },
+    {
+      "name": "새천년",
+      "sub": "Unofficialboyy",
+      "url": "https://music.apple.com/kr/album/saecheonnyeon/6811808019"
+    },
+    {
+      "name": "MAINSTREAM 2",
+      "sub": "키드밀리 & OKASHII",
+      "url": "https://music.apple.com/kr/album/mainstream-2/6838642919"
+    },
+    {
+      "name": "WINDMILL",
+      "sub": "Mark Lee",
+      "url": "https://music.apple.com/kr/album/windmill/6838634324"
+    },
+    {
+      "name": "The Ship Of Theseus",
+      "sub": "Various Artists",
+      "url": "https://music.apple.com/kr/album/the-ship-of-theseus/6831544902"
+    },
+    {
+      "name": "Grand Theft Auto VI: The Album (Deluxe Edition)",
+      "sub": "Various Artists",
+      "url": "https://music.apple.com/kr/album/grand-theft-auto-vi-the-album-deluxe-edition/6837496123"
+    },
+    {
+      "name": "TEEN TROUBLES",
+      "sub": "검정치마",
+      "url": "https://music.apple.com/kr/album/teen-troubles/1644821406"
+    }
+  ],
+  "changes": [
+    "1위 교체 — 33 → Prankstar",
+    "신규 진입 6개: 1위 Prankstar, 2위 NITROUS, 3위 Unspecial - The 4th Album, 11위 MAINSTREAM 2, 12위 WINDMILL",
+    "순위 이탈 6개: MAINSTREAM2, 그 마음은 곧, 평화, PERFECT STORM - EP, DREAM AFTER DREAM, S.W.I.S.H. - EP",
+    "최대 상승 — 새천년 (13위 → 10위)"
+  ]
+}

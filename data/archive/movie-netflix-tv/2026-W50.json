@@ -1,0 +1,66 @@
+{
+  "slug": "movie-netflix-tv",
+  "week_id": "2026-W50",
+  "year": 2026,
+  "week": 50,
+  "period": "2026-11-29 주간",
+  "collected_date": "2026-12-07",
+  "items": [
+    {
+      "name": "The Blue Road",
+      "sub": "리미티드 시리즈 · 차트 2주차",
+      "value": "360만 회"
+    },
+    {
+      "name": "The Law of Beasts",
+      "sub": "시즌 1 · 차트 2주차",
+      "value": "250만 회"
+    },
+    {
+      "name": "The Empress",
+      "sub": "시즌 3 · 차트 3주차",
+      "value": "220만 회"
+    },
+    {
+      "name": "Always on Call",
+      "sub": "시즌 1 · 차트 1주차",
+      "value": "190만 회"
+    },
+    {
+      "name": "Toos: The Van der Valk Kidnapping",
+      "sub": "리미티드 시리즈 · 차트 1주차",
+      "value": "180만 회"
+    },
+    {
+      "name": "Alicia's Law",
+      "sub": "시즌 1 · 차트 3주차",
+      "value": "170만 회"
+    },
+    {
+      "name": "Lupin",
+      "sub": "파트 4 · 차트 6주차",
+      "value": "160만 회"
+    },
+    {
+      "name": "100 Days of Deception",
+      "sub": "리미티드 시리즈 · 차트 3주차",
+      "value": "150만 회"
+    },
+    {
+      "name": "Stranded with my Mother-in-Law",
+      "sub": "시즌 4 · 차트 1주차",
+      "value": "150만 회"
+    },
+    {
+      "name": "Murder in Galicia",
+      "sub": "리미티드 시리즈 · 차트 3주차",
+      "value": "150만 회"
+    }
+  ],
+  "changes": [
+    "1위 교체 — The Law of Beasts → The Blue Road",
+    "신규 진입 4개: 4위 Always on Call, 5위 Toos: The Van der Valk Kidnapping, 8위 100 Days of Deception, 9위 Stranded with my Mother-in-Law",
+    "순위 이탈 4개: ChiaroScuro, Dead-End Job, Doctor X: Mafia in White, Anaesthesia",
+    "최대 상승 — The Blue Road (7위 → 1위)"
+  ]
+}

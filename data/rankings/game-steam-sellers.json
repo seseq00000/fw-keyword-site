@@ -11,7 +11,7 @@
   "value_label": "스팀 한국 스토어 판매가",
   "source": "Steam 스토어 공식 API — 인기 판매(한국)",
   "source_url": "https://store.steampowered.com/api/featuredcategories?cc=kr&l=korean",
-  "collected_date": "2026-12-07",
+  "collected_date": "2026-12-08",
   "related": [
     "game-steam",
     "game-popular"
@@ -29,40 +29,22 @@
       "url": "https://store.steampowered.com/app/5099290/"
     },
     {
+      "name": "Project Zomboid",
+      "sub": "40% 할인 (정가 26,500원)",
+      "value": "15,900원",
+      "url": "https://store.steampowered.com/app/108600/"
+    },
+    {
+      "name": "레이튼 교수와 증기의 신세계",
+      "sub": "",
+      "value": "83,390원",
+      "url": "https://store.steampowered.com/app/3384600/"
+    },
+    {
       "name": "프리스타일 풋볼 2",
       "sub": "",
       "value": "39,000원",
       "url": "https://store.steampowered.com/app/4004820/"
-    },
-    {
-      "name": "진격의거인３",
-      "sub": "",
-      "value": "79,800원",
-      "url": "https://store.steampowered.com/app/2916700/"
-    },
-    {
-      "name": "슬롯바운드 - Slotbound",
-      "sub": "",
-      "value": "12,000원",
-      "url": "https://store.steampowered.com/app/4459590/"
-    },
-    {
-      "name": "사이버펑크 2077: 얼티밋 에디션",
-      "sub": "60% 할인 (정가 100,900원)",
-      "value": "37,480원",
-      "url": "https://store.steampowered.com/app/32470/"
-    },
-    {
-      "name": "Red Dead Redemption 2",
-      "sub": "75% 할인 (정가 73,000원)",
-      "value": "18,250원",
-      "url": "https://store.steampowered.com/app/1174180/"
-    },
-    {
-      "name": "Football Manager 27",
-      "sub": "",
-      "value": "69,800원",
-      "url": "https://store.steampowered.com/app/4530370/"
     },
     {
       "name": "Cyberpunk 2077",
@@ -72,15 +54,33 @@
     },
     {
       "name": "Grand Theft Auto V 인핸스드",
-      "sub": "56% 할인 (정가 55,000원)",
-      "value": "24,200원",
+      "sub": "50% 할인 (정가 36,790원)",
+      "value": "18,390원",
       "url": "https://store.steampowered.com/app/3240220/"
     },
     {
       "name": "Grand Theft Auto V 인핸스드",
-      "sub": "56% 할인 (정가 55,000원)",
-      "value": "24,200원",
+      "sub": "50% 할인 (정가 36,790원)",
+      "value": "18,390원",
       "url": "https://store.steampowered.com/app/3240220/"
+    },
+    {
+      "name": "사이버펑크 2077: 얼티밋 에디션",
+      "sub": "60% 할인 (정가 100,900원)",
+      "value": "37,480원",
+      "url": "https://store.steampowered.com/app/32470/"
+    },
+    {
+      "name": "Call of Duty®: Modern Warfare® 4",
+      "sub": "",
+      "value": "80,000원",
+      "url": "https://store.steampowered.com/app/4435490/"
+    },
+    {
+      "name": "Football Manager 27",
+      "sub": "",
+      "value": "69,800원",
+      "url": "https://store.steampowered.com/app/4530370/"
     }
   ],
   "refresh": {

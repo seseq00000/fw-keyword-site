@@ -11,7 +11,7 @@
   "value_label": "스팀 한국 스토어 판매가",
   "source": "Steam 스토어 공식 API — 인기 판매(한국)",
   "source_url": "https://store.steampowered.com/api/featuredcategories?cc=kr&l=korean",
-  "collected_date": "2026-12-08",
+  "collected_date": "2026-12-09",
   "related": [
     "game-steam",
     "game-popular"
@@ -23,10 +23,34 @@
   ],
   "items": [
     {
-      "name": "Dub Night Live",
+      "name": "PUKEY GODDESS SHOT TRICK",
       "sub": "",
-      "value": "3,300원",
-      "url": "https://store.steampowered.com/app/5099290/"
+      "value": "5,600원",
+      "url": "https://store.steampowered.com/app/4150720/"
+    },
+    {
+      "name": "SPECIAL DARLING EDITION",
+      "sub": "",
+      "value": "18,800원",
+      "url": "https://store.steampowered.com/app/105995/"
+    },
+    {
+      "name": "레이튼 교수와 증기의 신세계",
+      "sub": "",
+      "value": "83,390원",
+      "url": "https://store.steampowered.com/app/3384600/"
+    },
+    {
+      "name": "PUKEY GODDESS SHOT TRICK - DIGITAL ARTWORKS",
+      "sub": "",
+      "value": "8,950원",
+      "url": "https://store.steampowered.com/app/5614680/"
+    },
+    {
+      "name": "PUKEY GODDESS SHOT TRICK SOUNDTRACK",
+      "sub": "",
+      "value": "8,950원",
+      "url": "https://store.steampowered.com/app/5614660/"
     },
     {
       "name": "Project Zomboid",
@@ -35,10 +59,10 @@
       "url": "https://store.steampowered.com/app/108600/"
     },
     {
-      "name": "레이튼 교수와 증기의 신세계",
+      "name": "Dub Night Live",
       "sub": "",
-      "value": "83,390원",
-      "url": "https://store.steampowered.com/app/3384600/"
+      "value": "3,300원",
+      "url": "https://store.steampowered.com/app/5099290/"
     },
     {
       "name": "프리스타일 풋볼 2",
@@ -53,34 +77,10 @@
       "url": "https://store.steampowered.com/app/1091500/"
     },
     {
-      "name": "Grand Theft Auto V 인핸스드",
-      "sub": "50% 할인 (정가 36,790원)",
-      "value": "18,390원",
-      "url": "https://store.steampowered.com/app/3240220/"
-    },
-    {
-      "name": "Grand Theft Auto V 인핸스드",
-      "sub": "50% 할인 (정가 36,790원)",
-      "value": "18,390원",
-      "url": "https://store.steampowered.com/app/3240220/"
-    },
-    {
       "name": "사이버펑크 2077: 얼티밋 에디션",
       "sub": "60% 할인 (정가 100,900원)",
       "value": "37,480원",
       "url": "https://store.steampowered.com/app/32470/"
-    },
-    {
-      "name": "Call of Duty®: Modern Warfare® 4",
-      "sub": "",
-      "value": "80,000원",
-      "url": "https://store.steampowered.com/app/4435490/"
-    },
-    {
-      "name": "Football Manager 27",
-      "sub": "",
-      "value": "69,800원",
-      "url": "https://store.steampowered.com/app/4530370/"
     }
   ],
   "refresh": {

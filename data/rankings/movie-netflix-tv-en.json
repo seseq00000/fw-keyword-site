@@ -9,7 +9,7 @@
   "value_label": "주간 시청 수",
   "source": "Netflix Top 10 공식 데이터 (top10.netflix.com)",
   "source_url": "https://top10.netflix.com/data/all-weeks-global.tsv",
-  "collected_date": "2026-12-02",
+  "collected_date": "2026-12-09",
   "related": [
     "movie-netflix-tv",
     "movie-netflix-films"
@@ -21,54 +21,54 @@
   ],
   "items": [
     {
-      "name": "The Trials of Karen Read",
+      "name": "Trinity",
       "sub": "시즌 1 · 차트 1주차",
-      "value": "1,300만 회"
+      "value": "1,350만 회"
     },
     {
-      "name": "The Body",
-      "sub": "시즌 1 · 차트 3주차",
-      "value": "570만 회"
-    },
-    {
-      "name": "From",
-      "sub": "시즌 1 · 차트 3주차",
-      "value": "440만 회"
+      "name": "Pride and Prejudice",
+      "sub": "리미티드 시리즈 · 차트 1주차",
+      "value": "700만 회"
     },
     {
       "name": "The Hunting Wives",
-      "sub": "시즌 2 · 차트 1주차",
-      "value": "420만 회"
-    },
-    {
-      "name": "Nate Bargatze: Good For Nathan",
-      "sub": "차트 1주차",
-      "value": "390만 회"
+      "sub": "시즌 2 · 차트 2주차",
+      "value": "660만 회"
     },
     {
       "name": "Salish's 12 Games of Christmas",
+      "sub": "시즌 1 · 차트 2주차",
+      "value": "500만 회"
+    },
+    {
+      "name": "The Hunting Wives",
+      "sub": "시즌 1 · 차트 6주차",
+      "value": "460만 회"
+    },
+    {
+      "name": "The Trials of Karen Read",
+      "sub": "시즌 1 · 차트 2주차",
+      "value": "420만 회"
+    },
+    {
+      "name": "The Body",
+      "sub": "시즌 1 · 차트 4주차",
+      "value": "390만 회"
+    },
+    {
+      "name": "From",
+      "sub": "시즌 1 · 차트 4주차",
+      "value": "320만 회"
+    },
+    {
+      "name": "World War II: Behind Enemy Lines",
       "sub": "시즌 1 · 차트 1주차",
-      "value": "360만 회"
+      "value": "320만 회"
     },
     {
-      "name": "Danny Go!",
-      "sub": "시즌 3 · 차트 1주차",
-      "value": "280만 회"
-    },
-    {
-      "name": "Mark Rober's CrunchLabs",
-      "sub": "시즌 6 · 차트 1주차",
-      "value": "240만 회"
-    },
-    {
-      "name": "Black Doves",
-      "sub": "시즌 2 · 차트 4주차",
-      "value": "240만 회"
-    },
-    {
-      "name": "Raw",
-      "sub": "November 23, 2026 · 차트 1주차",
-      "value": "220만 회"
+      "name": "From",
+      "sub": "시즌 2 · 차트 1주차",
+      "value": "270만 회"
     }
   ],
   "refresh": {

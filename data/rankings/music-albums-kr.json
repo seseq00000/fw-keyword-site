@@ -9,7 +9,7 @@
   "value_label": "애플 뮤직 앨범 재생량 순위 (대한민국)",
   "source": "Apple Music 공식 차트 — 인기 앨범(대한민국)",
   "source_url": "https://rss.marketingtools.apple.com/api/v2/kr/music/most-played/15/albums.json",
-  "collected_date": "2026-12-09",
+  "collected_date": "2026-12-11",
   "related": [
     "music-applemusic-kr"
   ],
@@ -19,6 +19,11 @@
     "앨범 차트는 인기곡 차트보다 변동이 느린 편입니다. 곡 하나를 듣는 것보다 앨범을 듣는 데 시간이 더 들기 때문에 순위가 하루 만에 뒤집히는 일은 상대적으로 적습니다. 두 차트를 함께 보면 '지금 뜨는 곡'과 '지금 오래 듣는 음악'을 나눠서 읽을 수 있습니다."
   ],
   "items": [
+    {
+      "name": "ANTIHERO",
+      "sub": "식케이 & 릴 모쉬핏",
+      "url": "https://music.apple.com/kr/album/antihero/6844928165"
+    },
     {
       "name": "Prankstar",
       "sub": "코드 쿤스트",
@@ -35,6 +40,11 @@
       "url": "https://music.apple.com/kr/album/unspecial-the-4th-album/6835781570"
     },
     {
+      "name": "쉬운생각",
+      "sub": "로꼬",
+      "url": "https://music.apple.com/kr/album/easy-thoughts/6841395618"
+    },
+    {
       "name": "TEAM BABY",
       "sub": "검정치마",
       "url": "https://music.apple.com/kr/album/team-baby/1242154383"
@@ -45,34 +55,9 @@
       "url": "https://music.apple.com/kr/album/33/6830586251"
     },
     {
-      "name": "킁",
-      "sub": "씨잼",
-      "url": "https://music.apple.com/kr/album/keung/1463936919"
-    },
-    {
       "name": "PULSE - EP",
       "sub": "리센느",
       "url": "https://music.apple.com/kr/album/pulse-ep/6828335122"
-    },
-    {
-      "name": "오보에",
-      "sub": "양홍원",
-      "url": "https://music.apple.com/kr/album/3-steps-forward-2-steps-back/1573192793"
-    },
-    {
-      "name": "쉬운생각",
-      "sub": "로꼬",
-      "url": "https://music.apple.com/kr/album/easy-thoughts/6841395618"
-    },
-    {
-      "name": "BREAK EVEN - EP",
-      "sub": "아일릿",
-      "url": "https://music.apple.com/kr/album/break-even-ep/6818511623"
-    },
-    {
-      "name": "새천년",
-      "sub": "Unofficialboyy",
-      "url": "https://music.apple.com/kr/album/saecheonnyeon/6811808019"
     },
     {
       "name": "mim",
@@ -80,19 +65,34 @@
       "url": "https://music.apple.com/kr/album/mim/6842315139"
     },
     {
-      "name": "MAINSTREAM 2",
-      "sub": "키드밀리 & OKASHII",
-      "url": "https://music.apple.com/kr/album/mainstream-2/6838642919"
+      "name": "킁",
+      "sub": "씨잼",
+      "url": "https://music.apple.com/kr/album/keung/1463936919"
+    },
+    {
+      "name": "오보에",
+      "sub": "양홍원",
+      "url": "https://music.apple.com/kr/album/3-steps-forward-2-steps-back/1573192793"
+    },
+    {
+      "name": "BREAK EVEN - EP",
+      "sub": "아일릿",
+      "url": "https://music.apple.com/kr/album/break-even-ep/6818511623"
+    },
+    {
+      "name": "K-FLIP+",
+      "sub": "식케이 & 릴 모쉬핏",
+      "url": "https://music.apple.com/kr/album/k-flip/1802528260"
+    },
+    {
+      "name": "새천년",
+      "sub": "Unofficialboyy",
+      "url": "https://music.apple.com/kr/album/saecheonnyeon/6811808019"
     },
     {
       "name": "TEEN TROUBLES",
       "sub": "검정치마",
       "url": "https://music.apple.com/kr/album/teen-troubles/1644821406"
-    },
-    {
-      "name": "anemoia - EP",
-      "sub": "라쿠나",
-      "url": "https://music.apple.com/kr/album/anemoia-ep/6838185119"
     }
   ],
   "refresh": {

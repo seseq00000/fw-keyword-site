@@ -11,7 +11,7 @@
   "value_label": "스팀 한국 스토어 판매가",
   "source": "Steam 스토어 공식 API — 인기 판매(한국)",
   "source_url": "https://store.steampowered.com/api/featuredcategories?cc=kr&l=korean",
-  "collected_date": "2026-12-11",
+  "collected_date": "2026-12-12",
   "related": [
     "game-steam",
     "game-popular"
@@ -35,16 +35,22 @@
       "url": "https://store.steampowered.com/app/3384600/"
     },
     {
+      "name": "Dub Night Live",
+      "sub": "",
+      "value": "3,300원",
+      "url": "https://store.steampowered.com/app/5099290/"
+    },
+    {
       "name": "어쩌다 갸루 요호에게 길러지게 된 이야기",
       "sub": "10% 할인 (정가 19,500원)",
       "value": "17,550원",
       "url": "https://store.steampowered.com/app/4424120/"
     },
     {
-      "name": "Dub Night Live",
+      "name": "Football Manager 27",
       "sub": "",
-      "value": "3,300원",
-      "url": "https://store.steampowered.com/app/5099290/"
+      "value": "69,800원",
+      "url": "https://store.steampowered.com/app/4530370/"
     },
     {
       "name": "Call of Duty®: Modern Warfare® 4",
@@ -53,22 +59,10 @@
       "url": "https://store.steampowered.com/app/4435490/"
     },
     {
-      "name": "SPECIAL DARLING EDITION",
-      "sub": "",
-      "value": "18,800원",
-      "url": "https://store.steampowered.com/app/105995/"
-    },
-    {
-      "name": "아머드 코어 VI 루비콘의 화염",
-      "sub": "50% 할인 (정가 69,800원)",
-      "value": "34,900원",
-      "url": "https://store.steampowered.com/app/1888160/"
-    },
-    {
-      "name": "엘프 파수꾼",
-      "sub": "10% 할인 (정가 12,500원)",
-      "value": "11,250원",
-      "url": "https://store.steampowered.com/app/2630420/"
+      "name": "Project Zomboid",
+      "sub": "40% 할인 (정가 26,500원)",
+      "value": "15,900원",
+      "url": "https://store.steampowered.com/app/108600/"
     },
     {
       "name": "에이스 컴뱃 8: 시브의 날개 (ACE COMBAT 8: WINGS OF THEVE)",
@@ -77,10 +71,16 @@
       "url": "https://store.steampowered.com/app/2288340/"
     },
     {
-      "name": "Football Manager 27",
+      "name": "Grand Theft Auto V 인핸스드",
+      "sub": "50% 할인 (정가 36,790원)",
+      "value": "18,390원",
+      "url": "https://store.steampowered.com/app/3240220/"
+    },
+    {
+      "name": "SPECIAL DARLING EDITION",
       "sub": "",
-      "value": "69,800원",
-      "url": "https://store.steampowered.com/app/4530370/"
+      "value": "18,800원",
+      "url": "https://store.steampowered.com/app/105995/"
     }
   ],
   "refresh": {

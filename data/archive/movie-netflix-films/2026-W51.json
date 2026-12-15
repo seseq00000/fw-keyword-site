@@ -1,0 +1,66 @@
+{
+  "slug": "movie-netflix-films",
+  "week_id": "2026-W51",
+  "year": 2026,
+  "week": 51,
+  "period": "2026-12-06 주간",
+  "collected_date": "2026-12-15",
+  "items": [
+    {
+      "name": "In a Holidaze",
+      "sub": "차트 1주차",
+      "value": "1,510만 회"
+    },
+    {
+      "name": "Dr. Seuss' The Grinch",
+      "sub": "차트 18주차",
+      "value": "990만 회"
+    },
+    {
+      "name": "The Super Mario Galaxy Movie",
+      "sub": "차트 1주차",
+      "value": "870만 회"
+    },
+    {
+      "name": "Steps",
+      "sub": "차트 3주차",
+      "value": "800만 회"
+    },
+    {
+      "name": "The Mosquito Bowl",
+      "sub": "차트 2주차",
+      "value": "740만 회"
+    },
+    {
+      "name": "Spider-Man: Brand New Day",
+      "sub": "차트 2주차",
+      "value": "660만 회"
+    },
+    {
+      "name": "Guarding Stars",
+      "sub": "차트 3주차",
+      "value": "620만 회"
+    },
+    {
+      "name": "Rio",
+      "sub": "차트 2주차",
+      "value": "530만 회"
+    },
+    {
+      "name": "Rio 2",
+      "sub": "차트 1주차",
+      "value": "500만 회"
+    },
+    {
+      "name": "Real Steel",
+      "sub": "차트 2주차",
+      "value": "370만 회"
+    }
+  ],
+  "changes": [
+    "1위 교체 — Steps → In a Holidaze",
+    "신규 진입 5개: 1위 In a Holidaze, 3위 The Super Mario Galaxy Movie, 8위 Rio, 9위 Rio 2, 10위 Real Steel",
+    "순위 이탈 5개: All for Christmas, Rob Lowe: The Outsider, Heartland, Despicable Me 4, Insidious: Out of the Further",
+    "최대 상승 — Dr. Seuss' The Grinch (5위 → 2위)"
+  ]
+}

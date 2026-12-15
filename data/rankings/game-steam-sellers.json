@@ -11,7 +11,7 @@
   "value_label": "스팀 한국 스토어 판매가",
   "source": "Steam 스토어 공식 API — 인기 판매(한국)",
   "source_url": "https://store.steampowered.com/api/featuredcategories?cc=kr&l=korean",
-  "collected_date": "2026-12-13",
+  "collected_date": "2026-12-15",
   "related": [
     "game-steam",
     "game-popular"
@@ -35,6 +35,18 @@
       "url": "https://store.steampowered.com/app/5099290/"
     },
     {
+      "name": "Palworld / 팰월드",
+      "sub": "30% 할인 (정가 32,000원)",
+      "value": "22,400원",
+      "url": "https://store.steampowered.com/app/1623730/"
+    },
+    {
+      "name": "Defilade",
+      "sub": "",
+      "value": "21,390원",
+      "url": "https://store.steampowered.com/app/5246700/"
+    },
+    {
       "name": "레이튼 교수와 증기의 신세계",
       "sub": "",
       "value": "83,390원",
@@ -47,10 +59,16 @@
       "url": "https://store.steampowered.com/app/4435490/"
     },
     {
-      "name": "Project Zomboid",
-      "sub": "40% 할인 (정가 26,500원)",
-      "value": "15,900원",
-      "url": "https://store.steampowered.com/app/108600/"
+      "name": "Football Manager 27",
+      "sub": "",
+      "value": "69,800원",
+      "url": "https://store.steampowered.com/app/4530370/"
+    },
+    {
+      "name": "Monster Hunter Wilds",
+      "sub": "25% 할인 (정가 45,800원)",
+      "value": "34,350원",
+      "url": "https://store.steampowered.com/app/2246340/"
     },
     {
       "name": "어쩌다 갸루 요호에게 길러지게 된 이야기",
@@ -59,28 +77,10 @@
       "url": "https://store.steampowered.com/app/4424120/"
     },
     {
-      "name": "Football Manager 27",
-      "sub": "",
-      "value": "69,800원",
-      "url": "https://store.steampowered.com/app/4530370/"
-    },
-    {
-      "name": "Grand Theft Auto V 인핸스드",
-      "sub": "50% 할인 (정가 36,790원)",
-      "value": "18,390원",
-      "url": "https://store.steampowered.com/app/3240220/"
-    },
-    {
       "name": "프리스타일 풋볼 2",
       "sub": "",
       "value": "39,000원",
       "url": "https://store.steampowered.com/app/4004820/"
-    },
-    {
-      "name": "SPECIAL DARLING EDITION",
-      "sub": "",
-      "value": "18,800원",
-      "url": "https://store.steampowered.com/app/105995/"
     }
   ],
   "refresh": {

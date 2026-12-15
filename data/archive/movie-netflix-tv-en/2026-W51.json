@@ -1,0 +1,65 @@
+{
+  "slug": "movie-netflix-tv-en",
+  "week_id": "2026-W51",
+  "year": 2026,
+  "week": 51,
+  "period": "2026-12-06 주간",
+  "collected_date": "2026-12-15",
+  "items": [
+    {
+      "name": "Trinity",
+      "sub": "시즌 1 · 차트 1주차",
+      "value": "1,350만 회"
+    },
+    {
+      "name": "Pride and Prejudice",
+      "sub": "리미티드 시리즈 · 차트 1주차",
+      "value": "700만 회"
+    },
+    {
+      "name": "The Hunting Wives",
+      "sub": "시즌 2 · 차트 2주차",
+      "value": "660만 회"
+    },
+    {
+      "name": "Salish's 12 Games of Christmas",
+      "sub": "시즌 1 · 차트 2주차",
+      "value": "500만 회"
+    },
+    {
+      "name": "The Hunting Wives",
+      "sub": "시즌 1 · 차트 6주차",
+      "value": "460만 회"
+    },
+    {
+      "name": "The Trials of Karen Read",
+      "sub": "시즌 1 · 차트 2주차",
+      "value": "420만 회"
+    },
+    {
+      "name": "The Body",
+      "sub": "시즌 1 · 차트 4주차",
+      "value": "390만 회"
+    },
+    {
+      "name": "From",
+      "sub": "시즌 1 · 차트 4주차",
+      "value": "320만 회"
+    },
+    {
+      "name": "World War II: Behind Enemy Lines",
+      "sub": "시즌 1 · 차트 1주차",
+      "value": "320만 회"
+    },
+    {
+      "name": "From",
+      "sub": "시즌 2 · 차트 1주차",
+      "value": "270만 회"
+    }
+  ],
+  "changes": [
+    "1위 교체 — The Trials of Karen Read → Trinity",
+    "신규 진입 3개: 1위 Trinity, 2위 Pride and Prejudice, 9위 World War II: Behind Enemy Lines",
+    "순위 이탈 5개: Nate Bargatze: Good For Nathan, Danny Go!, Mark Rober's CrunchLabs, Black Doves, Raw"
+  ]
+}

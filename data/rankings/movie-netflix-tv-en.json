@@ -9,7 +9,7 @@
   "value_label": "주간 시청 수",
   "source": "Netflix Top 10 공식 데이터 (top10.netflix.com)",
   "source_url": "https://top10.netflix.com/data/all-weeks-global.tsv",
-  "collected_date": "2026-12-09",
+  "collected_date": "2026-12-16",
   "related": [
     "movie-netflix-tv",
     "movie-netflix-films"
@@ -22,53 +22,53 @@
   "items": [
     {
       "name": "Trinity",
-      "sub": "시즌 1 · 차트 1주차",
-      "value": "1,350만 회"
+      "sub": "시즌 1 · 차트 2주차",
+      "value": "850만 회"
     },
     {
       "name": "Pride and Prejudice",
+      "sub": "리미티드 시리즈 · 차트 2주차",
+      "value": "810만 회"
+    },
+    {
+      "name": "The Murder of JonBenét Ramsey",
       "sub": "리미티드 시리즈 · 차트 1주차",
-      "value": "700만 회"
+      "value": "790만 회"
     },
     {
       "name": "The Hunting Wives",
-      "sub": "시즌 2 · 차트 2주차",
-      "value": "660만 회"
-    },
-    {
-      "name": "Salish's 12 Games of Christmas",
-      "sub": "시즌 1 · 차트 2주차",
-      "value": "500만 회"
-    },
-    {
-      "name": "The Hunting Wives",
-      "sub": "시즌 1 · 차트 6주차",
-      "value": "460만 회"
-    },
-    {
-      "name": "The Trials of Karen Read",
-      "sub": "시즌 1 · 차트 2주차",
-      "value": "420만 회"
-    },
-    {
-      "name": "The Body",
-      "sub": "시즌 1 · 차트 4주차",
+      "sub": "시즌 2 · 차트 3주차",
       "value": "390만 회"
     },
     {
-      "name": "From",
-      "sub": "시즌 1 · 차트 4주차",
-      "value": "320만 회"
+      "name": "Selling Sunset",
+      "sub": "시즌 10 · 차트 1주차",
+      "value": "350만 회"
     },
     {
-      "name": "World War II: Behind Enemy Lines",
+      "name": "Gabby’s Dollhouse: Makers and Bakers Holiday",
       "sub": "시즌 1 · 차트 1주차",
-      "value": "320만 회"
+      "value": "310만 회"
+    },
+    {
+      "name": "The Hunting Wives",
+      "sub": "시즌 1 · 차트 7주차",
+      "value": "310만 회"
+    },
+    {
+      "name": "The Body",
+      "sub": "시즌 1 · 차트 5주차",
+      "value": "290만 회"
+    },
+    {
+      "name": "Raw",
+      "sub": "December 7, 2026 · 차트 1주차",
+      "value": "230만 회"
     },
     {
       "name": "From",
-      "sub": "시즌 2 · 차트 1주차",
-      "value": "270만 회"
+      "sub": "시즌 1 · 차트 5주차",
+      "value": "220만 회"
     }
   ],
   "refresh": {

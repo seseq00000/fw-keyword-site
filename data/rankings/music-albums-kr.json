@@ -9,7 +9,7 @@
   "value_label": "애플 뮤직 앨범 재생량 순위 (대한민국)",
   "source": "Apple Music 공식 차트 — 인기 앨범(대한민국)",
   "source_url": "https://rss.marketingtools.apple.com/api/v2/kr/music/most-played/15/albums.json",
-  "collected_date": "2026-12-16",
+  "collected_date": "2026-12-17",
   "related": [
     "music-applemusic-kr"
   ],
@@ -55,14 +55,14 @@
       "url": "https://music.apple.com/kr/album/3-steps-forward-2-steps-back/1573192793"
     },
     {
-      "name": "33",
-      "sub": "혁오",
-      "url": "https://music.apple.com/kr/album/33/6830586251"
-    },
-    {
       "name": "PULSE - EP",
       "sub": "리센느",
       "url": "https://music.apple.com/kr/album/pulse-ep/6828335122"
+    },
+    {
+      "name": "33",
+      "sub": "혁오",
+      "url": "https://music.apple.com/kr/album/33/6830586251"
     },
     {
       "name": "새천년",
@@ -75,6 +75,11 @@
       "url": "https://music.apple.com/kr/album/break-even-ep/6818511623"
     },
     {
+      "name": "TEEN TROUBLES",
+      "sub": "검정치마",
+      "url": "https://music.apple.com/kr/album/teen-troubles/1644821406"
+    },
+    {
       "name": "쉬운생각",
       "sub": "로꼬",
       "url": "https://music.apple.com/kr/album/easy-thoughts/6841395618"
@@ -83,11 +88,6 @@
       "name": "rosie",
       "sub": "로제",
       "url": "https://music.apple.com/kr/album/rosie/1783280221"
-    },
-    {
-      "name": "TEEN TROUBLES",
-      "sub": "검정치마",
-      "url": "https://music.apple.com/kr/album/teen-troubles/1644821406"
     },
     {
       "name": "아름8",

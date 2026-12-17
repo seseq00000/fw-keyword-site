@@ -11,7 +11,7 @@
   "value_label": "스팀 한국 스토어 판매가",
   "source": "Steam 스토어 공식 API — 인기 판매(한국)",
   "source_url": "https://store.steampowered.com/api/featuredcategories?cc=kr&l=korean",
-  "collected_date": "2026-12-16",
+  "collected_date": "2026-12-17",
   "related": [
     "game-steam",
     "game-popular"
@@ -29,34 +29,16 @@
       "url": "https://store.steampowered.com/app/5246700/"
     },
     {
-      "name": "PUKEY GODDESS SHOT TRICK",
-      "sub": "",
-      "value": "5,600원",
-      "url": "https://store.steampowered.com/app/4150720/"
-    },
-    {
-      "name": "Dub Night Live",
-      "sub": "",
-      "value": "3,300원",
-      "url": "https://store.steampowered.com/app/5099290/"
-    },
-    {
       "name": "How to Train Your Spirit: The Exorcism of a Busty Ghost",
       "sub": "10% 할인 (정가 13,000원)",
       "value": "11,700원",
       "url": "https://store.steampowered.com/app/4327690/"
     },
     {
-      "name": "Football Manager 27",
+      "name": "PUKEY GODDESS SHOT TRICK",
       "sub": "",
-      "value": "69,800원",
-      "url": "https://store.steampowered.com/app/4530370/"
-    },
-    {
-      "name": "Palworld / 팰월드",
-      "sub": "30% 할인 (정가 32,000원)",
-      "value": "22,400원",
-      "url": "https://store.steampowered.com/app/1623730/"
+      "value": "5,600원",
+      "url": "https://store.steampowered.com/app/4150720/"
     },
     {
       "name": "Call of Duty®: Modern Warfare® 4",
@@ -65,22 +47,40 @@
       "url": "https://store.steampowered.com/app/4435490/"
     },
     {
+      "name": "Football Manager 27",
+      "sub": "",
+      "value": "69,800원",
+      "url": "https://store.steampowered.com/app/4530370/"
+    },
+    {
+      "name": "Dub Night Live",
+      "sub": "",
+      "value": "3,300원",
+      "url": "https://store.steampowered.com/app/5099290/"
+    },
+    {
       "name": "Monster Hunter Wilds",
       "sub": "25% 할인 (정가 45,800원)",
       "value": "34,350원",
       "url": "https://store.steampowered.com/app/2246340/"
     },
     {
+      "name": "Palworld / 팰월드",
+      "sub": "30% 할인 (정가 32,000원)",
+      "value": "22,400원",
+      "url": "https://store.steampowered.com/app/1623730/"
+    },
+    {
+      "name": "MONSTER HUNTER SERIES PACK",
+      "sub": "59% 할인 (정가 132,400원)",
+      "value": "35,560원",
+      "url": "https://store.steampowered.com/app/78134/"
+    },
+    {
       "name": "레이튼 교수와 증기의 신세계",
       "sub": "",
       "value": "83,390원",
       "url": "https://store.steampowered.com/app/3384600/"
-    },
-    {
-      "name": "Grand Theft Auto V 인핸스드",
-      "sub": "50% 할인 (정가 36,790원)",
-      "value": "18,390원",
-      "url": "https://store.steampowered.com/app/3240220/"
     }
   ],
   "refresh": {

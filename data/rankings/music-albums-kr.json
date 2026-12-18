@@ -9,7 +9,7 @@
   "value_label": "애플 뮤직 앨범 재생량 순위 (대한민국)",
   "source": "Apple Music 공식 차트 — 인기 앨범(대한민국)",
   "source_url": "https://rss.marketingtools.apple.com/api/v2/kr/music/most-played/15/albums.json",
-  "collected_date": "2026-12-17",
+  "collected_date": "2026-12-18",
   "related": [
     "music-applemusic-kr"
   ],
@@ -70,29 +70,29 @@
       "url": "https://music.apple.com/kr/album/saecheonnyeon/6811808019"
     },
     {
-      "name": "BREAK EVEN - EP",
-      "sub": "아일릿",
-      "url": "https://music.apple.com/kr/album/break-even-ep/6818511623"
-    },
-    {
       "name": "TEEN TROUBLES",
       "sub": "검정치마",
       "url": "https://music.apple.com/kr/album/teen-troubles/1644821406"
     },
     {
-      "name": "쉬운생각",
-      "sub": "로꼬",
-      "url": "https://music.apple.com/kr/album/easy-thoughts/6841395618"
+      "name": "BREAK EVEN - EP",
+      "sub": "아일릿",
+      "url": "https://music.apple.com/kr/album/break-even-ep/6818511623"
+    },
+    {
+      "name": "SKZ-REPLAY 2026 Pt.2",
+      "sub": "Stray Kids",
+      "url": "https://music.apple.com/kr/album/skz-replay-2026-pt-2/6842894787"
+    },
+    {
+      "name": "Gist The Artist 2",
+      "sub": "Gist",
+      "url": "https://music.apple.com/kr/album/gist-the-artist-2/6847528485"
     },
     {
       "name": "rosie",
       "sub": "로제",
       "url": "https://music.apple.com/kr/album/rosie/1783280221"
-    },
-    {
-      "name": "아름8",
-      "sub": "아라흔 & MPT",
-      "url": "https://music.apple.com/kr/album/arrm8/6779159591"
     }
   ],
   "refresh": {

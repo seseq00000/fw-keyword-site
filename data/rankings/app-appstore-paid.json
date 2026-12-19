@@ -9,7 +9,7 @@
   "value_label": "앱스토어 유료 앱 구매 순위",
   "source": "Apple App Store 공식 차트 — 유료 앱 순위(대한민국)",
   "source_url": "https://rss.marketingtools.apple.com/api/v2/kr/apps/top-paid/20/apps.json",
-  "collected_date": "2026-12-18",
+  "collected_date": "2026-12-19",
   "related": [
     "app-appstore-kr"
   ],
@@ -50,29 +50,14 @@
       "url": "https://apps.apple.com/kr/app/%EB%A1%A4%EB%A6%AC%EC%A6%88-%EA%B0%90%EC%84%B1-%ED%95%84%EB%A6%84-%EC%B9%B4%EB%A9%94%EB%9D%BC/id6805318319"
     },
     {
-      "name": "Shadowrocket",
-      "sub": "Shadow Launch Technology Limited",
-      "url": "https://apps.apple.com/kr/app/shadowrocket/id932747118"
-    },
-    {
       "name": "Band Session Note: 손글씨 악보앱",
       "sub": "sung ju KIM",
       "url": "https://apps.apple.com/kr/app/band-session-note-%EC%86%90%EA%B8%80%EC%94%A8-%EC%95%85%EB%B3%B4%EC%95%B1/id6781333991"
     },
     {
-      "name": "AnkiMobile Flashcards",
-      "sub": "Anki Software, LLC",
-      "url": "https://apps.apple.com/kr/app/ankimobile-flashcards/id373493387"
-    },
-    {
-      "name": "无锐化相机",
-      "sub": "北北 宋",
-      "url": "https://apps.apple.com/kr/app/%E6%97%A0%E9%94%90%E5%8C%96%E7%9B%B8%E6%9C%BA/id6504206143"
-    },
-    {
-      "name": "mute - 무음 카메라",
-      "sub": "forYou inc.",
-      "url": "https://apps.apple.com/kr/app/mute-%EB%AC%B4%EC%9D%8C-%EC%B9%B4%EB%A9%94%EB%9D%BC/id6831678517"
+      "name": "Shadowrocket",
+      "sub": "Shadow Launch Technology Limited",
+      "url": "https://apps.apple.com/kr/app/shadowrocket/id932747118"
     },
     {
       "name": "iY2K - 올인원 카메라 어플",
@@ -80,9 +65,14 @@
       "url": "https://apps.apple.com/kr/app/iy2k-%EC%98%AC%EC%9D%B8%EC%9B%90-%EC%B9%B4%EB%A9%94%EB%9D%BC-%EC%96%B4%ED%94%8C/id6801799964"
     },
     {
-      "name": "네거티브 - 필름 룩 필터.",
-      "sub": "스몰캐머러",
-      "url": "https://apps.apple.com/kr/app/%EB%84%A4%EA%B1%B0%ED%8B%B0%EB%B8%8C-%ED%95%84%EB%A6%84-%EB%A3%A9-%ED%95%84%ED%84%B0/id6453697787"
+      "name": "AnkiMobile Flashcards",
+      "sub": "Anki Software, LLC",
+      "url": "https://apps.apple.com/kr/app/ankimobile-flashcards/id373493387"
+    },
+    {
+      "name": "Jump Desktop (RDP, VNC, Fluid)",
+      "sub": "Phase Five Systems",
+      "url": "https://apps.apple.com/kr/app/jump-desktop-rdp-vnc-fluid/id364876095"
     },
     {
       "name": "회독JLPT VIP",
@@ -90,9 +80,19 @@
       "url": "https://apps.apple.com/kr/app/%ED%9A%8C%EB%8F%85jlpt-vip/id1455054515"
     },
     {
-      "name": "Jump Desktop (RDP, VNC, Fluid)",
-      "sub": "Phase Five Systems",
-      "url": "https://apps.apple.com/kr/app/jump-desktop-rdp-vnc-fluid/id364876095"
+      "name": "无锐化相机",
+      "sub": "北北 宋",
+      "url": "https://apps.apple.com/kr/app/%E6%97%A0%E9%94%90%E5%8C%96%E7%9B%B8%E6%9C%BA/id6504206143"
+    },
+    {
+      "name": "네거티브 - 필름 룩 필터.",
+      "sub": "스몰캐머러",
+      "url": "https://apps.apple.com/kr/app/%EB%84%A4%EA%B1%B0%ED%8B%B0%EB%B8%8C-%ED%95%84%EB%A6%84-%EB%A3%A9-%ED%95%84%ED%84%B0/id6453697787"
+    },
+    {
+      "name": "Procreate Pocket",
+      "sub": "Savage Interactive Pty Ltd",
+      "url": "https://apps.apple.com/kr/app/procreate-pocket/id916366645"
     }
   ],
   "refresh": {

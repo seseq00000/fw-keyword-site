@@ -44,11 +44,6 @@
       "url": "https://music.apple.com/kr/album/kiss-n-tell/6790439170"
     },
     {
-      "name": "NO FUCKERY (feat. Young B & ARAHEUN)",
-      "sub": "식케이 & 릴 모쉬핏",
-      "url": "https://music.apple.com/kr/album/no-fuckery-feat-young-b-araheun/6844928165"
-    },
-    {
       "name": "꿈꾸던 어른이 되었나요?",
       "sub": "머무르",
       "url": "https://music.apple.com/kr/album/%EA%BF%88%EA%BE%B8%EB%8D%98-%EC%96%B4%EB%A5%B8%EC%9D%B4-%EB%90%98%EC%97%88%EB%82%98%EC%9A%94/6781521706"
@@ -57,6 +52,11 @@
       "name": "With",
       "sub": "리센느",
       "url": "https://music.apple.com/kr/album/with/6828335122"
+    },
+    {
+      "name": "NO FUCKERY (feat. Young B & ARAHEUN)",
+      "sub": "식케이 & 릴 모쉬핏",
+      "url": "https://music.apple.com/kr/album/no-fuckery-feat-young-b-araheun/6844928165"
     },
     {
       "name": "REDRED",
@@ -69,9 +69,9 @@
       "url": "https://music.apple.com/kr/album/heavy-serenade/1892954835"
     },
     {
-      "name": "RUDE!",
-      "sub": "Hearts2Hearts",
-      "url": "https://music.apple.com/kr/album/rude/1875146814"
+      "name": "Ling Ling",
+      "sub": "검정치마",
+      "url": "https://music.apple.com/kr/album/ling-ling/1644821406"
     },
     {
       "name": "사랑한 만큼",
@@ -79,14 +79,14 @@
       "url": "https://music.apple.com/kr/album/%EC%82%AC%EB%9E%91%ED%95%9C-%EB%A7%8C%ED%81%BC/1608281009"
     },
     {
+      "name": "RUDE!",
+      "sub": "Hearts2Hearts",
+      "url": "https://music.apple.com/kr/album/rude/1875146814"
+    },
+    {
       "name": "백화요란 (Inside Out)",
       "sub": "리센느",
       "url": "https://music.apple.com/kr/album/%EB%B0%B1%ED%99%94%EC%9A%94%EB%9E%80-inside-out/6828335122"
-    },
-    {
-      "name": "Ling Ling",
-      "sub": "검정치마",
-      "url": "https://music.apple.com/kr/album/ling-ling/1644821406"
     },
     {
       "name": "Prankstar",
@@ -99,14 +99,14 @@
       "url": "https://music.apple.com/kr/album/love-attack/1764485168"
     },
     {
-      "name": "하지하지마",
-      "sub": "GOT7",
-      "url": "https://music.apple.com/kr/album/%ED%95%98%EC%A7%80%ED%95%98%EC%A7%80%EB%A7%88/942517529"
-    },
-    {
       "name": "It's Me",
       "sub": "아일릿",
       "url": "https://music.apple.com/kr/album/its-me/1887194024"
+    },
+    {
+      "name": "하지하지마",
+      "sub": "GOT7",
+      "url": "https://music.apple.com/kr/album/%ED%95%98%EC%A7%80%ED%95%98%EC%A7%80%EB%A7%88/942517529"
     },
     {
       "name": "사랑은 왜 해",
@@ -114,9 +114,9 @@
       "url": "https://music.apple.com/kr/album/%EC%82%AC%EB%9E%91%EC%9D%80-%EC%99%9C-%ED%95%B4/1751254743"
     },
     {
-      "name": "Angel Bite",
-      "sub": "투모로우바이투게더",
-      "url": "https://music.apple.com/kr/album/angel-bite/6815062084"
+      "name": "삐그덕 (feat. 아이유)",
+      "sub": "Crush",
+      "url": "https://music.apple.com/kr/album/%EC%82%90%EA%B7%B8%EB%8D%95-feat-%EC%95%84%EC%9D%B4%EC%9C%A0/6822679187"
     }
   ],
   "refresh": {

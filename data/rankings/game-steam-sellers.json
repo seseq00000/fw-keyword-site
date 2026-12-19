@@ -23,6 +23,18 @@
   ],
   "items": [
     {
+      "name": "Call of Duty®: Modern Warfare® 4",
+      "sub": "30% 할인 (정가 80,000원)",
+      "value": "56,000원",
+      "url": "https://store.steampowered.com/app/4435490/"
+    },
+    {
+      "name": "ELDEN RING",
+      "sub": "35% 할인 (정가 64,800원)",
+      "value": "42,120원",
+      "url": "https://store.steampowered.com/app/1245620/"
+    },
+    {
       "name": "DJMAX RESPECT V - V STAGE PACK",
       "sub": "10% 할인 (정가 29,800원)",
       "value": "26,820원",
@@ -35,34 +47,22 @@
       "url": "https://store.steampowered.com/app/24542/"
     },
     {
-      "name": "ELDEN RING",
-      "sub": "35% 할인 (정가 64,800원)",
-      "value": "42,120원",
-      "url": "https://store.steampowered.com/app/1245620/"
-    },
-    {
-      "name": "Call of Duty®: Modern Warfare® 4",
-      "sub": "30% 할인 (정가 80,000원)",
-      "value": "56,000원",
-      "url": "https://store.steampowered.com/app/4435490/"
-    },
-    {
       "name": "Football Manager 27",
       "sub": "20% 할인 (정가 69,800원)",
       "value": "55,840원",
       "url": "https://store.steampowered.com/app/4530370/"
     },
     {
-      "name": "V STAGE EDITION - DJMAX RESPECT V",
-      "sub": "60% 할인 (정가 79,600원)",
-      "value": "28,620원",
-      "url": "https://store.steampowered.com/app/110168/"
+      "name": "회사원의 엿보기",
+      "sub": "10% 할인 (정가 20,000원)",
+      "value": "18,000원",
+      "url": "https://store.steampowered.com/app/3651540/"
     },
     {
-      "name": "프리스타일 풋볼 2 : 월드 클래스 4 - 선수 패스",
-      "sub": "",
-      "value": "39,000원",
-      "url": "https://store.steampowered.com/app/5533390/"
+      "name": "Baldur's Gate 3",
+      "sub": "35% 할인 (정가 66,000원)",
+      "value": "42,900원",
+      "url": "https://store.steampowered.com/app/1086940/"
     },
     {
       "name": "붉은사막 Enhanced",
@@ -71,10 +71,10 @@
       "url": "https://store.steampowered.com/app/3321460/"
     },
     {
-      "name": "Baldur's Gate 3",
-      "sub": "35% 할인 (정가 66,000원)",
-      "value": "42,900원",
-      "url": "https://store.steampowered.com/app/1086940/"
+      "name": "검은 신화: 오공",
+      "sub": "30% 할인 (정가 64,800원)",
+      "value": "45,360원",
+      "url": "https://store.steampowered.com/app/2358720/"
     },
     {
       "name": "PUKEY GODDESS SHOT TRICK",

@@ -45,6 +45,11 @@
       "url": "https://music.apple.com/kr/album/team-baby/1242154383"
     },
     {
+      "name": "숨, 을 - EP",
+      "sub": "권오선",
+      "url": "https://music.apple.com/kr/album/omo-sanza-lettere-ep/6844352902"
+    },
+    {
       "name": "킁",
       "sub": "씨잼",
       "url": "https://music.apple.com/kr/album/keung/1463936919"
@@ -58,6 +63,11 @@
       "name": "PULSE - EP",
       "sub": "리센느",
       "url": "https://music.apple.com/kr/album/pulse-ep/6828335122"
+    },
+    {
+      "name": "bad pieces",
+      "sub": "wave to earth",
+      "url": "https://music.apple.com/kr/album/bad-pieces/6795233510"
     },
     {
       "name": "33",
@@ -75,24 +85,14 @@
       "url": "https://music.apple.com/kr/album/teen-troubles/1644821406"
     },
     {
-      "name": "BREAK EVEN - EP",
-      "sub": "아일릿",
-      "url": "https://music.apple.com/kr/album/break-even-ep/6818511623"
-    },
-    {
       "name": "SKZ-REPLAY 2026 Pt.2",
       "sub": "Stray Kids",
       "url": "https://music.apple.com/kr/album/skz-replay-2026-pt-2/6842894787"
     },
     {
-      "name": "Gist The Artist 2",
-      "sub": "Gist",
-      "url": "https://music.apple.com/kr/album/gist-the-artist-2/6847528485"
-    },
-    {
-      "name": "rosie",
-      "sub": "로제",
-      "url": "https://music.apple.com/kr/album/rosie/1783280221"
+      "name": "BREAK EVEN - EP",
+      "sub": "아일릿",
+      "url": "https://music.apple.com/kr/album/break-even-ep/6818511623"
     }
   ],
   "refresh": {

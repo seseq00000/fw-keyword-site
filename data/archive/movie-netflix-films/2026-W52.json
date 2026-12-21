@@ -1,0 +1,65 @@
+{
+  "slug": "movie-netflix-films",
+  "week_id": "2026-W52",
+  "year": 2026,
+  "week": 52,
+  "period": "2026-12-13 주간",
+  "collected_date": "2026-12-21",
+  "items": [
+    {
+      "name": "Bad Day",
+      "sub": "차트 1주차",
+      "value": "2,350만 회"
+    },
+    {
+      "name": "Dr. Seuss' The Grinch",
+      "sub": "차트 19주차",
+      "value": "1,720만 회"
+    },
+    {
+      "name": "In a Holidaze",
+      "sub": "차트 2주차",
+      "value": "1,150만 회"
+    },
+    {
+      "name": "Steps",
+      "sub": "차트 4주차",
+      "value": "570만 회"
+    },
+    {
+      "name": "Nobody",
+      "sub": "차트 2주차",
+      "value": "550만 회"
+    },
+    {
+      "name": "Gifted",
+      "sub": "차트 3주차",
+      "value": "500만 회"
+    },
+    {
+      "name": "Guarding Stars",
+      "sub": "차트 4주차",
+      "value": "420만 회"
+    },
+    {
+      "name": "Shrek",
+      "sub": "차트 20주차",
+      "value": "370만 회"
+    },
+    {
+      "name": "The Peanuts Movie",
+      "sub": "차트 1주차",
+      "value": "360만 회"
+    },
+    {
+      "name": "The Super Mario Galaxy Movie",
+      "sub": "차트 2주차",
+      "value": "360만 회"
+    }
+  ],
+  "changes": [
+    "1위 교체 — In a Holidaze → Bad Day",
+    "신규 진입 5개: 1위 Bad Day, 5위 Nobody, 6위 Gifted, 8위 Shrek, 9위 The Peanuts Movie",
+    "순위 이탈 5개: The Mosquito Bowl, Spider-Man: Brand New Day, Rio, Rio 2, Real Steel"
+  ]
+}

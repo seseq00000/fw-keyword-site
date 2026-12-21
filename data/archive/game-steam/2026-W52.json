@@ -1,0 +1,55 @@
+{
+  "slug": "game-steam",
+  "week_id": "2026-W52",
+  "year": 2026,
+  "week": 52,
+  "period": null,
+  "collected_date": "2026-12-21",
+  "items": [
+    {
+      "name": "Counter-Strike 2",
+      "sub": "최고 동시접속 132만 명"
+    },
+    {
+      "name": "PUBG: BATTLEGROUNDS",
+      "sub": "최고 동시접속 84.2만 명"
+    },
+    {
+      "name": "Dota 2",
+      "sub": "최고 동시접속 86.7만 명"
+    },
+    {
+      "name": "Wallpaper Engine",
+      "sub": "최고 동시접속 12.4만 명"
+    },
+    {
+      "name": "Path of Exile 2",
+      "sub": "최고 동시접속 57.1만 명"
+    },
+    {
+      "name": "ROB RUN",
+      "sub": "최고 동시접속 41만 명"
+    },
+    {
+      "name": "Deadlock",
+      "sub": "최고 동시접속 20.1만 명"
+    },
+    {
+      "name": "Apex 레전드™",
+      "sub": "최고 동시접속 20.9만 명"
+    },
+    {
+      "name": "Slay the Spire 2",
+      "sub": "최고 동시접속 12.3만 명 · 직전 주 10위"
+    },
+    {
+      "name": "War Thunder",
+      "sub": "최고 동시접속 11.7만 명 · 직전 주 13위"
+    }
+  ],
+  "changes": [
+    "1위 Counter-Strike 2 — 자리 유지",
+    "신규 진입 1개: 10위 War Thunder",
+    "순위 이탈 1개: Hollow Knight: Silksong"
+  ]
+}

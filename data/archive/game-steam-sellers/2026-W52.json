@@ -1,0 +1,76 @@
+{
+  "slug": "game-steam-sellers",
+  "week_id": "2026-W52",
+  "year": 2026,
+  "week": 52,
+  "period": null,
+  "collected_date": "2026-12-21",
+  "items": [
+    {
+      "name": "Call of Duty®: Modern Warfare® 4",
+      "sub": "30% 할인 (정가 80,000원)",
+      "value": "56,000원",
+      "url": "https://store.steampowered.com/app/4435490/"
+    },
+    {
+      "name": "Football Manager 27",
+      "sub": "20% 할인 (정가 69,800원)",
+      "value": "55,840원",
+      "url": "https://store.steampowered.com/app/4530370/"
+    },
+    {
+      "name": "ELDEN RING",
+      "sub": "35% 할인 (정가 64,800원)",
+      "value": "42,120원",
+      "url": "https://store.steampowered.com/app/1245620/"
+    },
+    {
+      "name": "Dub Night Live",
+      "sub": "25% 할인 (정가 3,300원)",
+      "value": "2,470원",
+      "url": "https://store.steampowered.com/app/5099290/"
+    },
+    {
+      "name": "DJMAX RESPECT V - V STAGE PACK",
+      "sub": "10% 할인 (정가 29,800원)",
+      "value": "26,820원",
+      "url": "https://store.steampowered.com/app/5684650/"
+    },
+    {
+      "name": "DELUXE EDITION - DJMAX RESPECT V",
+      "sub": "68% 할인 (정가 352,600원)",
+      "value": "100,530원",
+      "url": "https://store.steampowered.com/app/24542/"
+    },
+    {
+      "name": "PUKEY GODDESS SHOT TRICK",
+      "sub": "",
+      "value": "5,600원",
+      "url": "https://store.steampowered.com/app/4150720/"
+    },
+    {
+      "name": "검은 신화: 오공",
+      "sub": "30% 할인 (정가 64,800원)",
+      "value": "45,360원",
+      "url": "https://store.steampowered.com/app/2358720/"
+    },
+    {
+      "name": "Slay the Spire 2",
+      "sub": "20% 할인 (정가 27,000원)",
+      "value": "21,600원",
+      "url": "https://store.steampowered.com/app/2868840/"
+    },
+    {
+      "name": "Baldur's Gate 3",
+      "sub": "35% 할인 (정가 66,000원)",
+      "value": "42,900원",
+      "url": "https://store.steampowered.com/app/1086940/"
+    }
+  ],
+  "changes": [
+    "1위 교체 — PUKEY GODDESS SHOT TRICK → Call of Duty®: Modern Warfare® 4",
+    "신규 진입 6개: 3위 ELDEN RING, 5위 DJMAX RESPECT V - V STAGE PACK, 6위 DELUXE EDITION - DJMAX RESPECT V, 8위 검은 신화: 오공, 9위 Slay the Spire 2",
+    "순위 이탈 6개: Palworld / 팰월드, Defilade, 레이튼 교수와 증기의 신세계, Monster Hunter Wilds, 어쩌다 갸루 요호에게 길러지게 된 이야기",
+    "최대 상승 — Call of Duty®: Modern Warfare® 4 (6위 → 1위)"
+  ]
+}

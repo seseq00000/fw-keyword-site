@@ -1,0 +1,65 @@
+{
+  "slug": "movie-netflix-tv",
+  "week_id": "2026-W52",
+  "year": 2026,
+  "week": 52,
+  "period": "2026-12-13 주간",
+  "collected_date": "2026-12-21",
+  "items": [
+    {
+      "name": "Grifters",
+      "sub": "시즌 1 · 차트 1주차",
+      "value": "600만 회"
+    },
+    {
+      "name": "The December Breeze",
+      "sub": "시즌 1 · 차트 1주차",
+      "value": "300만 회"
+    },
+    {
+      "name": "The Riot",
+      "sub": "시즌 1 · 차트 1주차",
+      "value": "290만 회"
+    },
+    {
+      "name": "Gift",
+      "sub": "리미티드 시리즈 · 차트 1주차",
+      "value": "200만 회"
+    },
+    {
+      "name": "O Saathi Re: The Shape of Desire",
+      "sub": "시즌 1 · 차트 1주차",
+      "value": "200만 회"
+    },
+    {
+      "name": "Tantara",
+      "sub": "리미티드 시리즈 · 차트 1주차",
+      "value": "190만 회"
+    },
+    {
+      "name": "HONEY TRAP",
+      "sub": "시즌 1 · 차트 2주차",
+      "value": "170만 회"
+    },
+    {
+      "name": "Alicia's Law",
+      "sub": "시즌 1 · 차트 5주차",
+      "value": "140만 회"
+    },
+    {
+      "name": "Fool Night",
+      "sub": "시즌 1 · 차트 2주차",
+      "value": "140만 회"
+    },
+    {
+      "name": "Toos: The Van der Valk Kidnapping",
+      "sub": "리미티드 시리즈 · 차트 3주차",
+      "value": "130만 회"
+    }
+  ],
+  "changes": [
+    "1위 교체 — Toos: The Van der Valk Kidnapping → Grifters",
+    "신규 진입 6개: 1위 Grifters, 2위 The December Breeze, 3위 The Riot, 4위 Gift, 5위 O Saathi Re: The Shape of Desire",
+    "순위 이탈 6개: Always on Call, 100 Days of Deception, Stranded with my Mother-in-Law, The Empress, The Blue Road"
+  ]
+}

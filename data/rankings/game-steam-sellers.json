@@ -11,7 +11,7 @@
   "value_label": "스팀 한국 스토어 판매가",
   "source": "Steam 스토어 공식 API — 인기 판매(한국)",
   "source_url": "https://store.steampowered.com/api/featuredcategories?cc=kr&l=korean",
-  "collected_date": "2026-12-23",
+  "collected_date": "2026-12-24",
   "related": [
     "game-steam",
     "game-popular"
@@ -47,16 +47,16 @@
       "url": "https://store.steampowered.com/app/5099290/"
     },
     {
-      "name": "Baldur's Gate 3",
-      "sub": "35% 할인 (정가 66,000원)",
-      "value": "42,900원",
-      "url": "https://store.steampowered.com/app/1086940/"
+      "name": "DJMAX RESPECT V - V STAGE PACK",
+      "sub": "",
+      "value": "29,800원",
+      "url": "https://store.steampowered.com/app/5684650/"
     },
     {
-      "name": "DJMAX RESPECT V - V STAGE PACK",
-      "sub": "10% 할인 (정가 29,800원)",
-      "value": "26,820원",
-      "url": "https://store.steampowered.com/app/5684650/"
+      "name": "마법사의 밤",
+      "sub": "50% 할인 (정가 63,000원)",
+      "value": "31,500원",
+      "url": "https://store.steampowered.com/app/2052410/"
     },
     {
       "name": "Slay the Spire 2",
@@ -65,22 +65,22 @@
       "url": "https://store.steampowered.com/app/2868840/"
     },
     {
-      "name": "회사원의 엿보기",
-      "sub": "10% 할인 (정가 20,000원)",
-      "value": "18,000원",
-      "url": "https://store.steampowered.com/app/3651540/"
-    },
-    {
-      "name": "검은 신화: 오공",
-      "sub": "30% 할인 (정가 64,800원)",
-      "value": "45,360원",
-      "url": "https://store.steampowered.com/app/2358720/"
-    },
-    {
       "name": "DELUXE EDITION - DJMAX RESPECT V",
-      "sub": "68% 할인 (정가 352,600원)",
-      "value": "100,530원",
+      "sub": "67% 할인 (정가 352,600원)",
+      "value": "103,210원",
       "url": "https://store.steampowered.com/app/24542/"
+    },
+    {
+      "name": "Baldur's Gate 3",
+      "sub": "35% 할인 (정가 66,000원)",
+      "value": "42,900원",
+      "url": "https://store.steampowered.com/app/1086940/"
+    },
+    {
+      "name": "Palworld / 팰월드",
+      "sub": "30% 할인 (정가 32,000원)",
+      "value": "22,400원",
+      "url": "https://store.steampowered.com/app/1623730/"
     }
   ],
   "refresh": {

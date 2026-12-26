@@ -11,7 +11,7 @@
   "value_label": "스팀 한국 스토어 판매가",
   "source": "Steam 스토어 공식 API — 인기 판매(한국)",
   "source_url": "https://store.steampowered.com/api/featuredcategories?cc=kr&l=korean",
-  "collected_date": "2026-12-25",
+  "collected_date": "2026-12-26",
   "related": [
     "game-steam",
     "game-popular"
@@ -29,22 +29,16 @@
       "url": "https://store.steampowered.com/app/4435490/"
     },
     {
-      "name": "Football Manager 27",
-      "sub": "20% 할인 (정가 69,800원)",
-      "value": "55,840원",
-      "url": "https://store.steampowered.com/app/4530370/"
-    },
-    {
-      "name": "붉은사막 Enhanced",
-      "sub": "20% 할인 (정가 79,800원)",
-      "value": "63,840원",
-      "url": "https://store.steampowered.com/app/3321460/"
-    },
-    {
       "name": "ELDEN RING",
       "sub": "35% 할인 (정가 64,800원)",
       "value": "42,120원",
       "url": "https://store.steampowered.com/app/1245620/"
+    },
+    {
+      "name": "Football Manager 27",
+      "sub": "20% 할인 (정가 69,800원)",
+      "value": "55,840원",
+      "url": "https://store.steampowered.com/app/4530370/"
     },
     {
       "name": "Dub Night Live",
@@ -53,22 +47,28 @@
       "url": "https://store.steampowered.com/app/5099290/"
     },
     {
+      "name": "붉은사막 Enhanced",
+      "sub": "20% 할인 (정가 79,800원)",
+      "value": "63,840원",
+      "url": "https://store.steampowered.com/app/3321460/"
+    },
+    {
       "name": "Baldur's Gate 3",
       "sub": "35% 할인 (정가 66,000원)",
       "value": "42,900원",
       "url": "https://store.steampowered.com/app/1086940/"
     },
     {
-      "name": "마법사의 밤",
-      "sub": "50% 할인 (정가 63,000원)",
-      "value": "31,500원",
-      "url": "https://store.steampowered.com/app/2052410/"
+      "name": "Cyberpunk 2077",
+      "sub": "70% 할인 (정가 66,000원)",
+      "value": "19,800원",
+      "url": "https://store.steampowered.com/app/1091500/"
     },
     {
-      "name": "검은 신화: 오공",
-      "sub": "30% 할인 (정가 64,800원)",
-      "value": "45,360원",
-      "url": "https://store.steampowered.com/app/2358720/"
+      "name": "Palworld / 팰월드",
+      "sub": "30% 할인 (정가 32,000원)",
+      "value": "22,400원",
+      "url": "https://store.steampowered.com/app/1623730/"
     },
     {
       "name": "Slay the Spire 2",
@@ -77,10 +77,10 @@
       "url": "https://store.steampowered.com/app/2868840/"
     },
     {
-      "name": "마블 스파이더맨 2",
-      "sub": "33% 할인 (정가 62,800원)",
-      "value": "42,080원",
-      "url": "https://store.steampowered.com/app/2651280/"
+      "name": "DELUXE EDITION - DJMAX RESPECT V",
+      "sub": "67% 할인 (정가 352,600원)",
+      "value": "103,210원",
+      "url": "https://store.steampowered.com/app/24542/"
     }
   ],
   "refresh": {

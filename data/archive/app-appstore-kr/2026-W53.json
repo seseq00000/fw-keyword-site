@@ -1,0 +1,116 @@
+{
+  "slug": "app-appstore-kr",
+  "week_id": "2026-W53",
+  "year": 2026,
+  "week": 53,
+  "period": null,
+  "collected_date": "2026-12-28",
+  "items": [
+    {
+      "name": "피클: 나만의 AI 에이전트",
+      "sub": "Pickle Company",
+      "url": "https://apps.apple.com/kr/app/%ED%94%BC%ED%81%B4-%EB%82%98%EB%A7%8C%EC%9D%98-ai-%EC%97%90%EC%9D%B4%EC%A0%84%ED%8A%B8/id6795790129"
+    },
+    {
+      "name": "Meta Muse",
+      "sub": "Meta Platforms, Inc.",
+      "url": "https://apps.apple.com/kr/app/meta-muse/id6760173601"
+    },
+    {
+      "name": "네이버플러스 스토어",
+      "sub": "NAVER Corp.",
+      "url": "https://apps.apple.com/kr/app/%EB%84%A4%EC%9D%B4%EB%B2%84%ED%94%8C%EB%9F%AC%EC%8A%A4-%EC%8A%A4%ED%86%A0%EC%96%B4/id6738063154"
+    },
+    {
+      "name": "버드 - AI 얼리버드",
+      "sub": "NAVER Corp.",
+      "url": "https://apps.apple.com/kr/app/%EB%B2%84%EB%93%9C-ai-%EC%96%BC%EB%A6%AC%EB%B2%84%EB%93%9C/id6838129845"
+    },
+    {
+      "name": "NetShort - 인기 드라마 및 TV 프로그램",
+      "sub": "NETSTORY PTE. LTD.",
+      "url": "https://apps.apple.com/kr/app/netshort-%EC%9D%B8%EA%B8%B0-%EB%93%9C%EB%9D%BC%EB%A7%88-%EB%B0%8F-tv-%ED%94%84%EB%A1%9C%EA%B7%B8%EB%9E%A8/id6504849169"
+    },
+    {
+      "name": "Claude by Anthropic",
+      "sub": "Anthropic PBC",
+      "url": "https://apps.apple.com/kr/app/claude-by-anthropic/id6473753684"
+    },
+    {
+      "name": "DramaBox - 영화와 숏폼 드라마",
+      "sub": "STORYMATRIX PTE. LTD.",
+      "url": "https://apps.apple.com/kr/app/dramabox-%EC%98%81%ED%99%94%EC%99%80-%EC%88%8F%ED%8F%BC-%EB%93%9C%EB%9D%BC%EB%A7%88/id6445905219"
+    },
+    {
+      "name": "에브리타임",
+      "sub": "Vinu Labs Inc.",
+      "url": "https://apps.apple.com/kr/app/%EC%97%90%EB%B8%8C%EB%A6%AC%ED%83%80%EC%9E%84/id642416310"
+    },
+    {
+      "name": "듀오링고(Duolingo): 언어 학습",
+      "sub": "Duolingo",
+      "url": "https://apps.apple.com/kr/app/%EB%93%80%EC%98%A4%EB%A7%81%EA%B3%A0-duolingo-%EC%96%B8%EC%96%B4-%ED%95%99%EC%8A%B5/id570060128"
+    },
+    {
+      "name": "캐치테이블",
+      "sub": "WADcorp",
+      "url": "https://apps.apple.com/kr/app/%EC%BA%90%EC%B9%98%ED%85%8C%EC%9D%B4%EB%B8%94/id1485193566"
+    },
+    {
+      "name": "Google Gemini",
+      "sub": "Google · 생산성",
+      "url": "https://apps.apple.com/kr/app/google-gemini/id6477489729"
+    },
+    {
+      "name": "ICN SMARTPASS (인천공항 스마트패스)",
+      "sub": "인천국제공항공사 · 유틸리티",
+      "url": "https://apps.apple.com/kr/app/icn-smartpass-%EC%9D%B8%EC%B2%9C%EA%B3%B5%ED%95%AD-%EC%8A%A4%EB%A7%88%ED%8A%B8%ED%8C%A8%EC%8A%A4/id6443837919"
+    },
+    {
+      "name": "淘宝-年货节！",
+      "sub": "浙江淘宝网络有限公司 · 쇼핑",
+      "url": "https://apps.apple.com/kr/app/%E6%B7%98%E5%AE%9D-%E5%B9%B4%E8%B4%A7%E8%8A%82/id387682726"
+    },
+    {
+      "name": "Trip.com 트립닷컴 - 여행 할인 예약",
+      "sub": "Trip.com Travel Singapore Pte. Ltd. · 여행",
+      "url": "https://apps.apple.com/kr/app/trip-com-%ED%8A%B8%EB%A6%BD%EB%8B%B7%EC%BB%B4-%EC%97%AC%ED%96%89-%ED%95%A0%EC%9D%B8-%EC%98%88%EC%95%BD/id681752345"
+    },
+    {
+      "name": "CapCut: 사진 및 동영상 에디터",
+      "sub": "Bytedance Pte. Ltd · 사진 및 비디오",
+      "url": "https://apps.apple.com/kr/app/capcut-%EC%82%AC%EC%A7%84-%EB%B0%8F-%EB%8F%99%EC%98%81%EC%83%81-%EC%97%90%EB%94%94%ED%84%B0/id1500855883"
+    },
+    {
+      "name": "대한항공 My",
+      "sub": "Korean Air Lines Co., Ltd · 여행",
+      "url": "https://apps.apple.com/kr/app/%EB%8C%80%ED%95%9C%ED%95%AD%EA%B3%B5-my/id1512918989"
+    },
+    {
+      "name": "크로플 - 영상 편집",
+      "sub": "ohttne · 사진 및 비디오",
+      "url": "https://apps.apple.com/kr/app/%ED%81%AC%EB%A1%9C%ED%94%8C-%EC%98%81%EC%83%81-%ED%8E%B8%EC%A7%91/id6834720775"
+    },
+    {
+      "name": "월드클래스 - 대표 PC방 필수 앱 & 게이머 플랫폼",
+      "sub": "Bigpicture Interactive Co.,Ltd. · 라이프스타일",
+      "url": "https://apps.apple.com/kr/app/%EC%9B%94%EB%93%9C%ED%81%B4%EB%9E%98%EC%8A%A4-%EB%8C%80%ED%91%9C-pc%EB%B0%A9-%ED%95%84%EC%88%98-%EC%95%B1-%EA%B2%8C%EC%9D%B4%EB%A8%B8-%ED%94%8C%EB%9E%AB%ED%8F%BC/id6479704195"
+    },
+    {
+      "name": "쿠팡플레이",
+      "sub": "Coupang Corp. · 엔터테인먼트",
+      "url": "https://apps.apple.com/kr/app/%EC%BF%A0%ED%8C%A1%ED%94%8C%EB%A0%88%EC%9D%B4/id1536885649"
+    },
+    {
+      "name": "ChatGPT",
+      "sub": "OpenAI OpCo, LLC · 생산성",
+      "url": "https://apps.apple.com/kr/app/chatgpt/id6448311069"
+    }
+  ],
+  "changes": [
+    "1위 교체 — Meta Muse → 피클: 나만의 AI 에이전트",
+    "신규 진입 6개: 8위 에브리타임, 13위 淘宝-年货节！, 15위 CapCut: 사진 및 동영상 에디터, 17위 크로플 - 영상 편집, 18위 월드클래스 - 대표 PC방 필수 앱 & 게이머 플랫폼",
+    "순위 이탈 6개: 머니차곡 - 똑똑한 공유 가계부, 해피포인트, 투썸하트, DramaWave -일본 / 한국 / 인기 단편 드라마, 배스킨라빈스-배라를 배라앱으로!",
+    "최대 상승 — 듀오링고(Duolingo): 언어 학습 (20위 → 9위)"
+  ]
+}

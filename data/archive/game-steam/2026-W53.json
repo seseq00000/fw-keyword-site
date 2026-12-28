@@ -1,0 +1,54 @@
+{
+  "slug": "game-steam",
+  "week_id": "2026-W53",
+  "year": 2026,
+  "week": 53,
+  "period": null,
+  "collected_date": "2026-12-28",
+  "items": [
+    {
+      "name": "Counter-Strike 2",
+      "sub": "최고 동시접속 136.7만 명"
+    },
+    {
+      "name": "PUBG: BATTLEGROUNDS",
+      "sub": "최고 동시접속 92.8만 명"
+    },
+    {
+      "name": "Dota 2",
+      "sub": "최고 동시접속 86.3만 명"
+    },
+    {
+      "name": "Wallpaper Engine",
+      "sub": "최고 동시접속 12.2만 명"
+    },
+    {
+      "name": "Path of Exile 2",
+      "sub": "최고 동시접속 51.1만 명"
+    },
+    {
+      "name": "ROB RUN",
+      "sub": "최고 동시접속 39.2만 명"
+    },
+    {
+      "name": "Deadlock",
+      "sub": "최고 동시접속 18.7만 명"
+    },
+    {
+      "name": "Apex 레전드™",
+      "sub": "최고 동시접속 21.2만 명"
+    },
+    {
+      "name": "Slay the Spire 2",
+      "sub": "최고 동시접속 13.1만 명"
+    },
+    {
+      "name": "War Thunder",
+      "sub": "최고 동시접속 11.6만 명"
+    }
+  ],
+  "changes": [
+    "1위 Counter-Strike 2 — 자리 유지",
+    "순위 변동이 크지 않았습니다."
+  ]
+}

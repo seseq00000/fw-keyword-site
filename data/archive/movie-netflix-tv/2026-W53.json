@@ -1,0 +1,66 @@
+{
+  "slug": "movie-netflix-tv",
+  "week_id": "2026-W53",
+  "year": 2026,
+  "week": 53,
+  "period": "2026-12-20 주간",
+  "collected_date": "2026-12-28",
+  "items": [
+    {
+      "name": "Grifters",
+      "sub": "시즌 1 · 차트 2주차",
+      "value": "750만 회"
+    },
+    {
+      "name": "Tantara",
+      "sub": "리미티드 시리즈 · 차트 2주차",
+      "value": "300만 회"
+    },
+    {
+      "name": "Hide and See!",
+      "sub": "리미티드 시리즈 · 차트 1주차",
+      "value": "250만 회"
+    },
+    {
+      "name": "Million Dollar Secret: Mexico",
+      "sub": "시즌 1 · 차트 1주차",
+      "value": "220만 회"
+    },
+    {
+      "name": "The Cage",
+      "sub": "시즌 2 · 차트 1주차",
+      "value": "180만 회"
+    },
+    {
+      "name": "Alicia's Law",
+      "sub": "시즌 1 · 차트 6주차",
+      "value": "180만 회"
+    },
+    {
+      "name": "The Riot",
+      "sub": "시즌 1 · 차트 2주차",
+      "value": "160만 회"
+    },
+    {
+      "name": "Gift",
+      "sub": "리미티드 시리즈 · 차트 2주차",
+      "value": "140만 회"
+    },
+    {
+      "name": "The December Breeze",
+      "sub": "시즌 1 · 차트 2주차",
+      "value": "130만 회"
+    },
+    {
+      "name": "Chiranjeevi’s Megaverse",
+      "sub": "시즌 1 · 차트 1주차",
+      "value": "110만 회"
+    }
+  ],
+  "changes": [
+    "1위 Grifters — 자리 유지",
+    "신규 진입 4개: 3위 Hide and See!, 4위 Million Dollar Secret: Mexico, 5위 The Cage, 10위 Chiranjeevi’s Megaverse",
+    "순위 이탈 4개: O Saathi Re: The Shape of Desire, HONEY TRAP, Fool Night, Toos: The Van der Valk Kidnapping",
+    "최대 상승 — Tantara (6위 → 2위)"
+  ]
+}

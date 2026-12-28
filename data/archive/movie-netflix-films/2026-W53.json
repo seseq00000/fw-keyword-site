@@ -1,0 +1,65 @@
+{
+  "slug": "movie-netflix-films",
+  "week_id": "2026-W53",
+  "year": 2026,
+  "week": 53,
+  "period": "2026-12-20 주간",
+  "collected_date": "2026-12-28",
+  "items": [
+    {
+      "name": "Bad Day",
+      "sub": "차트 2주차",
+      "value": "2,430만 회"
+    },
+    {
+      "name": "Give Me Some Sugah",
+      "sub": "차트 1주차",
+      "value": "2,120만 회"
+    },
+    {
+      "name": "Dr. Seuss' The Grinch",
+      "sub": "차트 20주차",
+      "value": "1,750만 회"
+    },
+    {
+      "name": "A Deadly Affair: The Pamela Smart Story",
+      "sub": "차트 1주차",
+      "value": "830만 회"
+    },
+    {
+      "name": "Ray Gunn",
+      "sub": "차트 1주차",
+      "value": "490만 회"
+    },
+    {
+      "name": "Another Disaster Holiday",
+      "sub": "차트 1주차",
+      "value": "480만 회"
+    },
+    {
+      "name": "In a Holidaze",
+      "sub": "차트 3주차",
+      "value": "470만 회"
+    },
+    {
+      "name": "Steps",
+      "sub": "차트 5주차",
+      "value": "410만 회"
+    },
+    {
+      "name": "Gifted",
+      "sub": "차트 4주차",
+      "value": "390만 회"
+    },
+    {
+      "name": "Guarding Stars",
+      "sub": "차트 5주차",
+      "value": "380만 회"
+    }
+  ],
+  "changes": [
+    "1위 Bad Day — 자리 유지",
+    "신규 진입 4개: 2위 Give Me Some Sugah, 4위 A Deadly Affair: The Pamela Smart Story, 5위 Ray Gunn, 6위 Another Disaster Holiday",
+    "순위 이탈 4개: Nobody, Shrek, The Peanuts Movie, The Super Mario Galaxy Movie"
+  ]
+}

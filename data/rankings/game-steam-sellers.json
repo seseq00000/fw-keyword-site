@@ -11,7 +11,7 @@
   "value_label": "스팀 한국 스토어 판매가",
   "source": "Steam 스토어 공식 API — 인기 판매(한국)",
   "source_url": "https://store.steampowered.com/api/featuredcategories?cc=kr&l=korean",
-  "collected_date": "2026-12-29",
+  "collected_date": "2026-12-30",
   "related": [
     "game-steam",
     "game-popular"
@@ -29,10 +29,10 @@
       "url": "https://store.steampowered.com/app/4435490/"
     },
     {
-      "name": "Baldur's Gate 3",
-      "sub": "35% 할인 (정가 66,000원)",
-      "value": "42,900원",
-      "url": "https://store.steampowered.com/app/1086940/"
+      "name": "Football Manager 27",
+      "sub": "20% 할인 (정가 69,800원)",
+      "value": "55,840원",
+      "url": "https://store.steampowered.com/app/4530370/"
     },
     {
       "name": "ELDEN RING",
@@ -47,28 +47,16 @@
       "url": "https://store.steampowered.com/app/5099290/"
     },
     {
-      "name": "Football Manager 27",
-      "sub": "20% 할인 (정가 69,800원)",
-      "value": "55,840원",
-      "url": "https://store.steampowered.com/app/4530370/"
+      "name": "Baldur's Gate 3",
+      "sub": "35% 할인 (정가 66,000원)",
+      "value": "42,900원",
+      "url": "https://store.steampowered.com/app/1086940/"
     },
     {
-      "name": "Core Keeper",
-      "sub": "40% 할인 (정가 21,500원)",
-      "value": "12,900원",
-      "url": "https://store.steampowered.com/app/1621690/"
-    },
-    {
-      "name": "Slay the Spire 2",
-      "sub": "20% 할인 (정가 27,000원)",
-      "value": "21,600원",
-      "url": "https://store.steampowered.com/app/2868840/"
-    },
-    {
-      "name": "환생주점",
-      "sub": "20% 할인 (정가 18,500원)",
-      "value": "14,800원",
-      "url": "https://store.steampowered.com/app/3236900/"
+      "name": "Escape from Tarkov - The Unheard Steam Edition",
+      "sub": "18% 할인 (정가 265,000원)",
+      "value": "217,730원",
+      "url": "https://store.steampowered.com/app/74190/"
     },
     {
       "name": "Escape from Tarkov",
@@ -77,10 +65,22 @@
       "url": "https://store.steampowered.com/app/3932890/"
     },
     {
-      "name": "PUKEY GODDESS SHOT TRICK",
-      "sub": "",
-      "value": "5,600원",
-      "url": "https://store.steampowered.com/app/4150720/"
+      "name": "Slay the Spire 2",
+      "sub": "20% 할인 (정가 27,000원)",
+      "value": "21,600원",
+      "url": "https://store.steampowered.com/app/2868840/"
+    },
+    {
+      "name": "EA SPORTS FC™ 27",
+      "sub": "60% 할인 (정가 80,000원)",
+      "value": "32,000원",
+      "url": "https://store.steampowered.com/app/4080220/"
+    },
+    {
+      "name": "붉은사막 Enhanced",
+      "sub": "20% 할인 (정가 79,800원)",
+      "value": "63,840원",
+      "url": "https://store.steampowered.com/app/3321460/"
     }
   ],
   "refresh": {

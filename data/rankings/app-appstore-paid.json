@@ -9,7 +9,7 @@
   "value_label": "앱스토어 유료 앱 구매 순위",
   "source": "Apple App Store 공식 차트 — 유료 앱 순위(대한민국)",
   "source_url": "https://rss.marketingtools.apple.com/api/v2/kr/apps/top-paid/20/apps.json",
-  "collected_date": "2026-12-30",
+  "collected_date": "2026-12-31",
   "related": [
     "app-appstore-kr"
   ],
@@ -45,14 +45,19 @@
       "url": "https://apps.apple.com/kr/app/%EB%A1%A4%EB%A6%AC%EC%A6%88-%EA%B0%90%EC%84%B1-%ED%95%84%EB%A6%84-%EC%B9%B4%EB%A9%94%EB%9D%BC/id6805318319"
     },
     {
+      "name": "영뽀또 - 감성 구도 카메라",
+      "sub": "Seungyun Kim",
+      "url": "https://apps.apple.com/kr/app/%EC%98%81%EB%BD%80%EB%98%90-%EA%B0%90%EC%84%B1-%EA%B5%AC%EB%8F%84-%EC%B9%B4%EB%A9%94%EB%9D%BC/id6763737180"
+    },
+    {
       "name": "Shadowrocket",
       "sub": "Shadow Launch Technology Limited",
       "url": "https://apps.apple.com/kr/app/shadowrocket/id932747118"
     },
     {
-      "name": "영뽀또 - 감성 구도 카메라",
-      "sub": "Seungyun Kim",
-      "url": "https://apps.apple.com/kr/app/%EC%98%81%EB%BD%80%EB%98%90-%EA%B0%90%EC%84%B1-%EA%B5%AC%EB%8F%84-%EC%B9%B4%EB%A9%94%EB%9D%BC/id6763737180"
+      "name": "The Last Elevator!",
+      "sub": "Enric Hosman",
+      "url": "https://apps.apple.com/kr/app/the-last-elevator/id6850168516"
     },
     {
       "name": "iY2K - 올인원 카메라 어플",
@@ -60,9 +65,9 @@
       "url": "https://apps.apple.com/kr/app/iy2k-%EC%98%AC%EC%9D%B8%EC%9B%90-%EC%B9%B4%EB%A9%94%EB%9D%BC-%EC%96%B4%ED%94%8C/id6801799964"
     },
     {
-      "name": "The Last Elevator!",
-      "sub": "Enric Hosman",
-      "url": "https://apps.apple.com/kr/app/the-last-elevator/id6850168516"
+      "name": "无锐化相机",
+      "sub": "北北 宋",
+      "url": "https://apps.apple.com/kr/app/%E6%97%A0%E9%94%90%E5%8C%96%E7%9B%B8%E6%9C%BA/id6504206143"
     },
     {
       "name": "DayGrid: 데일리스케줄, 하루 계획표",
@@ -73,11 +78,6 @@
       "name": "AnkiMobile Flashcards",
       "sub": "Anki Software, LLC",
       "url": "https://apps.apple.com/kr/app/ankimobile-flashcards/id373493387"
-    },
-    {
-      "name": "无锐化相机",
-      "sub": "北北 宋",
-      "url": "https://apps.apple.com/kr/app/%E6%97%A0%E9%94%90%E5%8C%96%E7%9B%B8%E6%9C%BA/id6504206143"
     },
     {
       "name": "Jump Desktop (RDP, VNC, Fluid)",

@@ -11,7 +11,7 @@
   "value_label": "스팀 한국 스토어 판매가",
   "source": "Steam 스토어 공식 API — 인기 판매(한국)",
   "source_url": "https://store.steampowered.com/api/featuredcategories?cc=kr&l=korean",
-  "collected_date": "2026-12-30",
+  "collected_date": "2026-12-31",
   "related": [
     "game-steam",
     "game-popular"
@@ -22,6 +22,12 @@
     "할인율은 순위를 끌어올리는 가장 강력한 변수입니다. 출시된 지 몇 년 지난 게임이 상위권에 있다면 대개 큰 폭의 할인이 걸려 있고, 반대로 정가 그대로인 게임이 1위에 있다면 신작이라는 뜻입니다. 가격 옆의 할인 표시를 함께 보면 그 게임이 왜 지금 팔리는지 대체로 설명이 됩니다."
   ],
   "items": [
+    {
+      "name": "택티컬 커맨더스 R",
+      "sub": "10% 할인 (정가 22,500원)",
+      "value": "20,250원",
+      "url": "https://store.steampowered.com/app/4595270/"
+    },
     {
       "name": "Call of Duty®: Modern Warfare® 4",
       "sub": "30% 할인 (정가 80,000원)",
@@ -35,22 +41,16 @@
       "url": "https://store.steampowered.com/app/4530370/"
     },
     {
-      "name": "ELDEN RING",
-      "sub": "35% 할인 (정가 64,800원)",
-      "value": "42,120원",
-      "url": "https://store.steampowered.com/app/1245620/"
-    },
-    {
       "name": "Dub Night Live",
       "sub": "25% 할인 (정가 3,300원)",
       "value": "2,470원",
       "url": "https://store.steampowered.com/app/5099290/"
     },
     {
-      "name": "Baldur's Gate 3",
-      "sub": "35% 할인 (정가 66,000원)",
-      "value": "42,900원",
-      "url": "https://store.steampowered.com/app/1086940/"
+      "name": "ELDEN RING",
+      "sub": "35% 할인 (정가 64,800원)",
+      "value": "42,120원",
+      "url": "https://store.steampowered.com/app/1245620/"
     },
     {
       "name": "Escape from Tarkov - The Unheard Steam Edition",
@@ -59,28 +59,28 @@
       "url": "https://store.steampowered.com/app/74190/"
     },
     {
-      "name": "Escape from Tarkov",
-      "sub": "25% 할인 (정가 69,500원)",
-      "value": "52,120원",
-      "url": "https://store.steampowered.com/app/3932890/"
-    },
-    {
-      "name": "Slay the Spire 2",
-      "sub": "20% 할인 (정가 27,000원)",
-      "value": "21,600원",
-      "url": "https://store.steampowered.com/app/2868840/"
-    },
-    {
-      "name": "EA SPORTS FC™ 27",
-      "sub": "60% 할인 (정가 80,000원)",
-      "value": "32,000원",
-      "url": "https://store.steampowered.com/app/4080220/"
+      "name": "Baldur's Gate 3",
+      "sub": "35% 할인 (정가 66,000원)",
+      "value": "42,900원",
+      "url": "https://store.steampowered.com/app/1086940/"
     },
     {
       "name": "붉은사막 Enhanced",
       "sub": "20% 할인 (정가 79,800원)",
       "value": "63,840원",
       "url": "https://store.steampowered.com/app/3321460/"
+    },
+    {
+      "name": "Cyberpunk 2077",
+      "sub": "70% 할인 (정가 66,000원)",
+      "value": "19,800원",
+      "url": "https://store.steampowered.com/app/1091500/"
+    },
+    {
+      "name": "클레르 옵스퀴르: 33 원정대",
+      "sub": "30% 할인 (정가 54,800원)",
+      "value": "38,360원",
+      "url": "https://store.steampowered.com/app/1903340/"
     }
   ],
   "refresh": {

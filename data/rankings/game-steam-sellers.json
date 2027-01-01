@@ -11,7 +11,7 @@
   "value_label": "스팀 한국 스토어 판매가",
   "source": "Steam 스토어 공식 API — 인기 판매(한국)",
   "source_url": "https://store.steampowered.com/api/featuredcategories?cc=kr&l=korean",
-  "collected_date": "2026-12-31",
+  "collected_date": "2027-01-01",
   "related": [
     "game-steam",
     "game-popular"
@@ -23,28 +23,16 @@
   ],
   "items": [
     {
-      "name": "택티컬 커맨더스 R",
-      "sub": "10% 할인 (정가 22,500원)",
-      "value": "20,250원",
-      "url": "https://store.steampowered.com/app/4595270/"
-    },
-    {
       "name": "Call of Duty®: Modern Warfare® 4",
       "sub": "30% 할인 (정가 80,000원)",
       "value": "56,000원",
       "url": "https://store.steampowered.com/app/4435490/"
     },
     {
-      "name": "Football Manager 27",
-      "sub": "20% 할인 (정가 69,800원)",
-      "value": "55,840원",
-      "url": "https://store.steampowered.com/app/4530370/"
-    },
-    {
-      "name": "Dub Night Live",
-      "sub": "25% 할인 (정가 3,300원)",
-      "value": "2,470원",
-      "url": "https://store.steampowered.com/app/5099290/"
+      "name": "택티컬 커맨더스 R",
+      "sub": "10% 할인 (정가 22,500원)",
+      "value": "20,250원",
+      "url": "https://store.steampowered.com/app/4595270/"
     },
     {
       "name": "ELDEN RING",
@@ -53,10 +41,10 @@
       "url": "https://store.steampowered.com/app/1245620/"
     },
     {
-      "name": "Escape from Tarkov - The Unheard Steam Edition",
-      "sub": "18% 할인 (정가 265,000원)",
-      "value": "217,730원",
-      "url": "https://store.steampowered.com/app/74190/"
+      "name": "Astra: Your Virtual Assistant",
+      "sub": "10% 할인 (정가 16,500원)",
+      "value": "14,850원",
+      "url": "https://store.steampowered.com/app/3853440/"
     },
     {
       "name": "Baldur's Gate 3",
@@ -65,22 +53,34 @@
       "url": "https://store.steampowered.com/app/1086940/"
     },
     {
+      "name": "Football Manager 27",
+      "sub": "20% 할인 (정가 69,800원)",
+      "value": "55,840원",
+      "url": "https://store.steampowered.com/app/4530370/"
+    },
+    {
       "name": "붉은사막 Enhanced",
       "sub": "20% 할인 (정가 79,800원)",
       "value": "63,840원",
       "url": "https://store.steampowered.com/app/3321460/"
     },
     {
-      "name": "Cyberpunk 2077",
-      "sub": "70% 할인 (정가 66,000원)",
-      "value": "19,800원",
-      "url": "https://store.steampowered.com/app/1091500/"
+      "name": "검은 신화: 오공",
+      "sub": "30% 할인 (정가 64,800원)",
+      "value": "45,360원",
+      "url": "https://store.steampowered.com/app/2358720/"
     },
     {
-      "name": "클레르 옵스퀴르: 33 원정대",
-      "sub": "30% 할인 (정가 54,800원)",
-      "value": "38,360원",
-      "url": "https://store.steampowered.com/app/1903340/"
+      "name": "Dub Night Live",
+      "sub": "25% 할인 (정가 3,300원)",
+      "value": "2,470원",
+      "url": "https://store.steampowered.com/app/5099290/"
+    },
+    {
+      "name": "Escape from Tarkov",
+      "sub": "25% 할인 (정가 69,500원)",
+      "value": "52,120원",
+      "url": "https://store.steampowered.com/app/3932890/"
     }
   ],
   "refresh": {

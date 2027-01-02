@@ -11,7 +11,7 @@
   "value_label": "스팀 한국 스토어 판매가",
   "source": "Steam 스토어 공식 API — 인기 판매(한국)",
   "source_url": "https://store.steampowered.com/api/featuredcategories?cc=kr&l=korean",
-  "collected_date": "2027-01-01",
+  "collected_date": "2027-01-02",
   "related": [
     "game-steam",
     "game-popular"
@@ -29,28 +29,16 @@
       "url": "https://store.steampowered.com/app/4435490/"
     },
     {
-      "name": "택티컬 커맨더스 R",
-      "sub": "10% 할인 (정가 22,500원)",
-      "value": "20,250원",
-      "url": "https://store.steampowered.com/app/4595270/"
+      "name": "Baldur's Gate 3",
+      "sub": "35% 할인 (정가 66,000원)",
+      "value": "42,900원",
+      "url": "https://store.steampowered.com/app/1086940/"
     },
     {
       "name": "ELDEN RING",
       "sub": "35% 할인 (정가 64,800원)",
       "value": "42,120원",
       "url": "https://store.steampowered.com/app/1245620/"
-    },
-    {
-      "name": "Astra: Your Virtual Assistant",
-      "sub": "10% 할인 (정가 16,500원)",
-      "value": "14,850원",
-      "url": "https://store.steampowered.com/app/3853440/"
-    },
-    {
-      "name": "Baldur's Gate 3",
-      "sub": "35% 할인 (정가 66,000원)",
-      "value": "42,900원",
-      "url": "https://store.steampowered.com/app/1086940/"
     },
     {
       "name": "Football Manager 27",
@@ -65,10 +53,10 @@
       "url": "https://store.steampowered.com/app/3321460/"
     },
     {
-      "name": "검은 신화: 오공",
-      "sub": "30% 할인 (정가 64,800원)",
-      "value": "45,360원",
-      "url": "https://store.steampowered.com/app/2358720/"
+      "name": "Escape from Tarkov - The Unheard Steam Edition",
+      "sub": "18% 할인 (정가 265,000원)",
+      "value": "217,730원",
+      "url": "https://store.steampowered.com/app/74190/"
     },
     {
       "name": "Dub Night Live",
@@ -81,6 +69,18 @@
       "sub": "25% 할인 (정가 69,500원)",
       "value": "52,120원",
       "url": "https://store.steampowered.com/app/3932890/"
+    },
+    {
+      "name": "검은 신화: 오공",
+      "sub": "30% 할인 (정가 64,800원)",
+      "value": "45,360원",
+      "url": "https://store.steampowered.com/app/2358720/"
+    },
+    {
+      "name": "Palworld / 팰월드",
+      "sub": "30% 할인 (정가 32,000원)",
+      "value": "22,400원",
+      "url": "https://store.steampowered.com/app/1623730/"
     }
   ],
   "refresh": {

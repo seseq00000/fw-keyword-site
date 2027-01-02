@@ -11,7 +11,7 @@
   "value_label": "애플 뮤직 재생량 순위 (대한민국)",
   "source": "Apple Music 공식 차트 — 인기곡(대한민국)",
   "source_url": "https://rss.marketingtools.apple.com/api/v2/kr/music/most-played/20/songs.json",
-  "collected_date": "2027-01-01",
+  "collected_date": "2027-01-02",
   "analysis": [
     "애플 뮤직 한국 차트는 국내 이용자의 재생량만 집계하기 때문에, 스포티파이 같은 글로벌 차트와 달리 한국 청취 취향이 거의 그대로 드러납니다. 실제로 이 차트는 대부분 K-POP으로 채워지며, 해외 곡이 상위권에 오르는 경우는 드뭅니다.",
     "한 팀의 곡이 여러 개 동시에 차트에 오르는 장면이 자주 나타납니다. 이는 팬덤이 타이틀곡만이 아니라 앨범 수록곡까지 반복 재생할 때 생기는 패턴으로, 컴백 직후 특히 두드러집니다. 같은 서비스의 앨범 차트와 나란히 놓고 보면 소비 방식의 차이가 더 분명해집니다.",
@@ -44,6 +44,11 @@
       "url": "https://music.apple.com/kr/album/%EC%82%AC%EB%9E%91%ED%95%9C-%EB%A7%8C%ED%81%BC/1608281009"
     },
     {
+      "name": "Antifreeze",
+      "sub": "검정치마",
+      "url": "https://music.apple.com/kr/album/antifreeze/1316404325"
+    },
+    {
       "name": "Lucky Girl Syndrome",
       "sub": "아일릿",
       "url": "https://music.apple.com/kr/album/lucky-girl-syndrome/1734500886"
@@ -74,11 +79,6 @@
       "url": "https://music.apple.com/kr/album/with/6828335122"
     },
     {
-      "name": "Antifreeze",
-      "sub": "검정치마",
-      "url": "https://music.apple.com/kr/album/antifreeze/1316404325"
-    },
-    {
       "name": "Heavy Serenade",
       "sub": "NMIXX",
       "url": "https://music.apple.com/kr/album/heavy-serenade/1892954835"
@@ -94,9 +94,9 @@
       "url": "https://music.apple.com/kr/album/love-attack/1764485168"
     },
     {
-      "name": "BLACKHOLE",
-      "sub": "아이브",
-      "url": "https://music.apple.com/kr/album/blackhole/1875882418"
+      "name": "한시 오분 (1:05)",
+      "sub": "검정치마",
+      "url": "https://music.apple.com/kr/album/%ED%95%9C%EC%8B%9C-%EC%98%A4%EB%B6%84-1-05/1242154383"
     },
     {
       "name": "It's Me",
@@ -109,14 +109,14 @@
       "url": "https://music.apple.com/kr/album/%EC%82%AC%EB%9E%91%EC%9D%80-%EC%99%9C-%ED%95%B4/1751254743"
     },
     {
-      "name": "한시 오분 (1:05)",
-      "sub": "검정치마",
-      "url": "https://music.apple.com/kr/album/%ED%95%9C%EC%8B%9C-%EC%98%A4%EB%B6%84-1-05/1242154383"
-    },
-    {
       "name": "별이 떨어지네",
       "sub": "민희",
       "url": "https://music.apple.com/kr/album/%EB%B3%84%EC%9D%B4-%EB%96%A8%EC%96%B4%EC%A7%80%EB%84%A4/6848502531"
+    },
+    {
+      "name": "BLACKHOLE",
+      "sub": "아이브",
+      "url": "https://music.apple.com/kr/album/blackhole/1875882418"
     }
   ],
   "refresh": {
